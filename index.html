@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felix Schapiro</title>
+<meta name="claude:search" content="A personal home page with a name, a short professional bio and a list of projects. It opens with an illustrated band of layered blue mountain ridges under a dawn sky. Similar to a personal portfolio or about-me site.">
+<meta name="description" content="Felix Schapiro's personal site: a short bio and the projects hosted on felixschapiro.com.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1622);--ink:light-dark(#14202e,#e8eef5);--muted:light-dark(#4a5a6c,#a6b4c4);
+--line:light-dark(#d9e1ea,#24344a);--panel:light-dark(#eef3f8,#152235);--accent:light-dark(#d9462b,#ff7a5c);
+--sky1:light-dark(#f7d6bd,#0b1424);--sky2:light-dark(#fbeee2,#1b2a44);--sun:light-dark(#fff3e6,#e9edf2);
+--r1:light-dark(#b7c8da,#2b3d58);--r2:light-dark(#8ca6c2,#22334c);--r3:light-dark(#5f7fa3,#192840);--r4:light-dark(#2f4d70,#111d30);--r5:light-dark(#1c3350,#0a1322);
+--heroink:light-dark(#14202e,#f2f5f9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:absolute;inset:0 0 auto 0;z-index:2}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
+nav .home{font-weight:600;text-decoration:none;color:var(--heroink)}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;color:var(--heroink);border-radius:8px}
+nav ul a:hover{background:color-mix(in srgb,var(--heroink) 8%,transparent)}
+header{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-start;background:linear-gradient(180deg,var(--sky2) 0%,var(--sky1) 70%);overflow:hidden}
+header svg{position:absolute;inset:auto 0 0 0;width:100%;height:62%;display:block}
+.hero{position:relative;z-index:1;padding-top:clamp(110px,16vh,170px);padding-bottom:40px}
+h1,h2{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(44px,8vw,84px);color:var(--heroink);letter-spacing:-0.01em}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:34em;margin:18px 0 0;color:var(--heroink)}
+.hero .own{font-size:15px;opacity:.8;margin-top:10px}
+section{padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
+h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:24px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about p{margin:0 0 16px;max-width:66ch}
+.roles{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.roles li{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:14px 0;border-bottom:1px solid var(--line)}
+.roles b{font-weight:600}
+.roles span{color:var(--muted);font-size:15px}
+.roles li.now b::after{content:"Current";margin-left:10px;font-size:12.5px;font-weight:600;color:var(--accent);vertical-align:2px}
+.focus{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.focus li{background:var(--panel);border-radius:999px;padding:6px 14px;font-size:15px}
+#projects{background:var(--panel)}
+.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;background:var(--bg);border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 1px 0 var(--line),0 10px 30px color-mix(in srgb,var(--ink) 8%,transparent)}
+.proj .txt{padding:clamp(22px,4vw,40px)}
+.proj h3{font-size:clamp(22px,2.6vw,28px);line-height:1.2;margin:0 0 10px}
+.proj p{margin:0 0 16px;color:var(--muted);max-width:52ch}
+.proj .go{font-weight:600;color:var(--accent);display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.proj .meta{font-size:14px;color:var(--muted);margin-top:4px}
+.proj .meta a{text-decoration-color:var(--line);text-underline-offset:3px}
+.viz{background:var(--r4);color:#e8eef5;padding:clamp(22px,4vw,36px);display:flex;flex-direction:column;justify-content:flex-end;gap:12px}
+.viz .k{font-size:14px;opacity:.85;color:#ff9a80;font-weight:600}
+.dash{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.dash li{display:grid;gap:2px;padding:12px 0;border-top:1px solid rgba(255,255,255,.18)}
+.dash b{font-weight:600;color:#ffffff}
+.dash span{font-size:14.5px;opacity:.8}
+.next{margin-top:28px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:14.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:70ch}
+@media(max-width:760px){.about,.proj{grid-template-columns:minmax(0,1fr)}nav ul a{padding:0 8px}}
+@media(prefers-reduced-motion:no-preference){.proj{transition:transform .15s}.proj:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+<nav aria-label="Site"><div class="wrap"><a class="home" href="#top">felixschapiro.com</a><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li></ul></div></nav>
+
+<header id="top">
+<svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle cx="1080" cy="250" r="70" fill="var(--sun)" opacity=".9"/>
+<path fill="var(--r1)" d="M0 300 C120 250 220 230 330 262 S520 190 640 214 S860 170 980 210 S1220 168 1320 196 S1420 210 1440 206 V520 H0Z"/>
+<path fill="var(--r2)" d="M0 352 C90 318 200 300 300 322 S470 268 590 292 S780 250 900 286 S1120 246 1240 276 S1400 262 1440 272 V520 H0Z"/>
+<path fill="var(--r3)" d="M0 404 C110 372 210 356 340 378 S540 330 660 356 S880 318 1010 350 S1240 316 1350 340 S1430 336 1440 338 V520 H0Z"/>
+<path fill="var(--r4)" d="M0 452 C140 420 260 408 380 428 S600 390 740 414 S960 384 1100 408 S1330 392 1440 404 V520 H0Z"/>
+<path fill="var(--r5)" d="M0 492 C160 470 300 462 460 478 S760 452 920 470 S1240 456 1440 466 V520 H0Z"/>
+</svg>
+<div class="wrap hero">
+<h1>Felix Schapiro</h1>
+<p>Public servant in Richmond, Virginia, working on how the Commonwealth trains, supports and connects its workforce.</p>
+<p class="own">felixschapiro.com is Felix's personal domain and the home of his projects.</p>
+</div>
+</header>
+
+<main>
+<section id="about" class="wrap">
+<div class="about">
+<div>
+<h2>About</h2>
+<ul class="focus" aria-label="Areas of focus"><li>Workforce development</li><li>Public benefits modernization</li><li>Cross-agency data</li></ul>
+</div>
+<div>
+<p>Felix Schapiro has spent his career in Virginia public service, working where jobs, training and public benefits meet. His work centers on workforce development, modernizing how people apply for and receive benefits, and joining up data across state agencies so programs can see what is working and for whom.</p>
+<p>He is Deputy Director for Workforce Initiatives at the Virginia Department of Health Professions. He studied at William &amp; Mary and lives in Richmond.</p>
+<ul class="roles">
+<li class="now"><b>Deputy Director for Workforce Initiatives</b><span>Virginia Department of Health Professions</span></li>
+<li><b>Director of Economic Mobility</b><span>Virginia Department of Social Services</span></li>
+<li><b>Senior Policy Advisor for Economic Development</b><span>City of Richmond</span></li>
+<li><b>Assistant Secretary of Labor</b><span>Commonwealth of Virginia, under Governor Ralph Northam</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="wrap">
+<h2>Projects</h2>
+<a class="proj" href="https://healthcareworkforcedata.felixschapiro.com/">
+<div class="txt">
+<h3>Virginia health workforce dashboards</h3>
+<p>Where Virginia is short of clinicians, what health care jobs pay across the state, how careers and turnover play out, and how health care employment is changing. Built from free federal data from HRSA, BLS and the Census Bureau, and refreshed every night.</p>
+<span class="go">Open the dashboards</span>
+<div class="meta">healthcareworkforcedata.felixschapiro.com</div>
+</div>
+<div class="viz">
+<span class="k">Inside</span>
+<ul class="dash">
+<li><b>Shortage areas</b><span>Where clinicians are scarce</span></li>
+<li><b>Jobs and pay</b><span>Pay ranges by job and region</span></li>
+<li><b>Careers and turnover</b><span>Pay growth and who leaves</span></li>
+<li><b>Health care employment</b><span>Jobs and wages over time</span></li>
+</ul>
+</div>
+</a>
+<p class="next">More projects will be added here as they launch.</p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p>This is the personal website of Felix Schapiro. The projects here are personal work. They are not official products of the Commonwealth of Virginia or any state agency, and the views are his own.</p>
+<p>© 2026 Felix Schapiro</p>
+</div></footer>
+</body>
+</html>
