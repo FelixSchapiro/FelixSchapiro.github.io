@@ -19,6 +19,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 a{color:inherit;text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+[tabindex="-1"]:focus{outline:none}
 .wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
 nav{border-bottom:1px solid var(--line)}
@@ -437,8 +438,7 @@ function renderResults() {
   const {list, userW, train} = scoreAll(answers);
   const top = list[0];
   $("#res-title").textContent = top.c.name;
-  const why = reasons(top, userW);
-  $("#res-lede").textContent = why.length ? `You lean toward ${why.slice(0, 2).map(lower).join(" and ")}. Here's what that career looks like in Virginia.` : "Here's what that career looks like in Virginia.";
+  $("#res-lede").textContent = top.over ? "It takes more training than you picked, but it matched your answers best. Here's what the work looks like in Virginia." : "Out of 20 careers, this one lines up best with your answers. Here's what the work looks like in Virginia.";
   $("#top-card").innerHTML = careerCard(top, userW);
   const runners = list.slice(1, 4);
   $("#runners").innerHTML = runners.map((r, i) => `<button type="button" class="mini" data-i="${i + 1}"><span class="e" aria-hidden="true">${ICON[r.c.soc] || "🩺"}</span><span><b>${esc(r.c.name)}</b><span>${esc(reasons(r, userW).slice(0, 2).join(" · ") || r.c.area)}</span></span></button>`).join("");
@@ -477,16 +477,20 @@ $("#share").addEventListener("click", async () => {
 });
 
 // ---------- Load data ----------
-fetch("careers.json", {cache: "no-cache"}).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
-  DATA = d;
-  const v = esc(d.onet_version);
-  $("#data-note").innerHTML = `Data last updated ${esc(new Date(d.updated + "T12:00:00").toLocaleDateString("en-US", {month: "long", day: "numeric", year: "numeric"}))} and checked for changes every night. Pay and jobs are from ${esc(d.oews_year)}. Future demand compares HRSA's projected supply and demand for ${esc(d.outlook_year)}.`;
-  $("#onet-credit").innerHTML = `This page includes information from the <a href="https://www.onetcenter.org/database.html">O*NET ${v} Database</a> by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> license. O*NET® is a trademark of USDOL/ETA. Felix Schapiro has modified all or some of this information: ratings are rescaled to compare these 20 careers, home health aides and personal care aides are combined, and a few careers without O*NET ratings borrow them from a closely related occupation. USDOL/ETA has not approved, endorsed, or tested these modifications.`;
+function fromHash() {
   const m = location.hash.match(/^#a=(\d+)$/);
   if (m && m[1].length === Q.length && [...m[1]].every((ch, i) => +ch < Q[i].o.length)) {
     answers = [...m[1]].map(Number);
     renderResults();
   }
+}
+fetch("careers.json", {cache: "no-cache"}).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+  DATA = d;
+  const v = esc(d.onet_version);
+  $("#data-note").innerHTML = `Data last updated ${esc(new Date(d.updated + "T12:00:00").toLocaleDateString("en-US", {month: "long", day: "numeric", year: "numeric"}))} and checked for changes every night. Pay and jobs are from ${esc(d.oews_year)}. Future demand compares HRSA's projected supply and demand for ${esc(d.outlook_year)}.`;
+  $("#onet-credit").innerHTML = `This page includes information from the <a href="https://www.onetcenter.org/database.html">O*NET ${v} Database</a> by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> license. O*NET® is a trademark of USDOL/ETA. Felix Schapiro has modified all or some of this information: ratings are rescaled to compare these 20 careers, home health aides and personal care aides are combined, and a few careers without O*NET ratings borrow them from a closely related occupation. USDOL/ETA has not approved, endorsed, or tested these modifications.`;
+  fromHash();
+  addEventListener("hashchange", fromHash);
 }).catch(() => { $("#load-error").hidden = false; $("#start").disabled = true; });
 </script>
 </body>
