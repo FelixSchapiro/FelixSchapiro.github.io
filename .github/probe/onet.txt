@@ -1,0 +1,440 @@
+versions on page: [('31', '0')]
+== occupation_data: 1017 lines
+O*NET-SOC Code,Title,Description
+29-1141.00,Registered Nurses,"Assess patient health problems and needs, develop and implement nursing care plans, and maintain medical records. Administer nursing care to ill, injured, convalescent, or disabled patients. May advise patients on health maintenance and disease prevention or provide case management. Licensing or registration required."
+== interests: FAILED HTTP Error 404: Not Found
+== career_interest_types: 8308 lines
+O*NET-SOC Code,Title,Element ID,Element Name,Scale ID,Scale Name,Data Value,Date,Domain Source
+29-1141.00,Registered Nurses,1.B.1.a,Realistic,OI,Occupational Interests,3.46,02/2026,Machine Learning/Expert
+29-1141.00,Registered Nurses,1.B.1.b,Investigative,OI,Occupational Interests,4.71,02/2026,Machine Learning/Expert
+29-1141.00,Registered Nurses,1.B.1.c,Artistic,OI,Occupational Interests,1.34,02/2026,Machine Learning/Expert
+29-1141.00,Registered Nurses,1.B.1.d,Social,OI,Occupational Interests,5.57,02/2026,Machine Learning/Expert
+29-1141.00,Registered Nurses,1.B.1.e,Enterprising,OI,Occupational Interests,2.38,02/2026,Machine Learning/Expert
+29-1141.00,Registered Nurses,1.B.1.f,Conventional,OI,Occupational Interests,4.75,02/2026,Machine Learning/Expert
+29-1141.00,Registered Nurses,1.B.1.g,First Interest High-Point,IH,Occupational Interest High-Point,4.00,02/2026,Machine Learning/Expert
+29-1141.00,Registered Nurses,1.B.1.h,Second Interest High-Point,IH,Occupational Interest High-Point,6.00,02/2026,Machine Learning/Expert
+29-1141.00,Registered Nurses,1.B.1.i,Third Interest High-Point,IH,Occupational Interest High-Point,2.00,02/2026,Machine Learning/Expert
+== specific_interest_areas: 73063 lines
+O*NET-SOC Code,Title,Element ID,Element Name,Scale ID,Scale Name,Data Value,Date,Domain Source
+29-1141.00,Registered Nurses,1.B.3.a,Mechanics/Electronics,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.a,Mechanics/Electronics,OI,Occupational Interests,1.29,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.b,Construction/Woodwork,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.b,Construction/Woodwork,OI,Occupational Interests,1.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.c,Transportation/Machine Operation,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.c,Transportation/Machine Operation,OI,Occupational Interests,1.13,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.d,Physical/Manual Labor,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.d,Physical/Manual Labor,OI,Occupational Interests,2.10,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.e,Protective Service,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.e,Protective Service,OI,Occupational Interests,1.71,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.f,Agriculture,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.f,Agriculture,OI,Occupational Interests,1.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.g,Nature/Outdoors,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.g,Nature/Outdoors,OI,Occupational Interests,1.06,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.h,Animal Service,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.h,Animal Service,OI,Occupational Interests,1.02,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.i,Athletics,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.i,Athletics,OI,Occupational Interests,1.11,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.j,Engineering,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.j,Engineering,OI,Occupational Interests,1.26,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.k,Physical Science,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.k,Physical Science,OI,Occupational Interests,1.61,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.l,Life Science,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.l,Life Science,OI,Occupational Interests,3.50,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.m,Medical Science,DS,Summary Display Rank,4.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.m,Medical Science,OI,Occupational Interests,4.06,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.n,Social Science,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.n,Social Science,OI,Occupational Interests,2.57,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.o,Humanities,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.o,Humanities,OI,Occupational Interests,1.38,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.p,Mathematics/Statistics,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.p,Mathematics/Statistics,OI,Occupational Interests,2.28,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.q,Information Technology,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.q,Information Technology,OI,Occupational Interests,1.65,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.r,Visual Arts,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.r,Visual Arts,OI,Occupational Interests,1.11,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.s,Applied Arts and Design,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.s,Applied Arts and Design,OI,Occupational Interests,1.05,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.t,Performing Arts,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.t,Performing Arts,OI,Occupational Interests,1.02,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.u,Music,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.u,Music,OI,Occupational Interests,1.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.v,Creative Writing,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.v,Creative Writing,OI,Occupational Interests,1.07,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.w,Media,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.w,Media,OI,Occupational Interests,1.17,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.x,Culinary Art,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.x,Culinary Art,OI,Occupational Interests,1.19,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.y,Teaching/Education,DS,Summary Display Rank,3.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.y,Teaching/Education,OI,Occupational Interests,4.09,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.z,Social Service,DS,Summary Display Rank,2.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.z,Social Service,OI,Occupational Interests,5.53,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.aa,Health Care Service,DS,Summary Display Rank,1.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.aa,Health Care Service,OI,Occupational Interests,6.92,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.ab,Religious Activities,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.ab,Religious Activities,OI,Occupational Interests,1.11,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.ac,Personal Service,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.ac,Personal Service,OI,Occupational Interests,2.89,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.ad,Professional Advising,DS,Summary Display Rank,0.00,05/2026,AI/Expert
+29-1141.00,Registered Nurses,1.B.3.ad,Professional Advising,OI,Occupational Interests,3.22,05/2026,AI/Expert
+== work_activities: 74703 lines
+O*NET-SOC Code,Title,Element ID,Element Name,Scale ID,Scale Name,Data Value,N,Standard Error,Lower CI Bound,Upper CI Bound,Recommend Suppress,Not Relevant,Date,Domain Source
+29-1141.00,Registered Nurses,4.A.1.a.1,Getting Information,IM,Importance,4.76,29,0.1145,4.5300,4.9993,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.1.a.1,Getting Information,LV,Level,4.61,27,0.4893,3.6047,5.6162,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",IM,Importance,4.15,29,0.3936,3.3482,4.9607,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",LV,Level,5.58,28,0.6734,4.1999,6.9632,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.1.b.1,"Identifying Objects, Actions, and Events",IM,Importance,4.57,28,0.1726,4.2200,4.9284,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.1.b.1,"Identifying Objects, Actions, and Events",LV,Level,6.07,27,0.3427,5.3684,6.7772,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",IM,Importance,3.99,28,0.3270,3.3235,4.6654,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",LV,Level,3.46,27,0.2916,2.8569,4.0556,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",IM,Importance,2.51,25,0.5511,1.3684,3.6433,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",LV,Level,2.18,27,0.7723,0.5966,3.7714,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",IM,Importance,4.00,28,0.4173,3.1457,4.8580,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",LV,Level,3.77,26,0.6803,2.3679,5.1702,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.a.2,Processing Information,IM,Importance,3.72,29,0.3688,2.9664,4.4773,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.a.2,Processing Information,LV,Level,3.98,29,0.6975,2.5482,5.4056,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,IM,Importance,4.51,29,0.2623,3.9772,5.0000,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,LV,Level,4.11,29,0.5346,3.0163,5.2064,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.a.4,Analyzing Data or Information,IM,Importance,3.93,28,0.4182,3.0753,4.7916,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.a.4,Analyzing Data or Information,LV,Level,5.09,28,0.5854,3.8934,6.2957,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.1,Making Decisions and Solving Problems,IM,Importance,4.54,28,0.1936,4.1465,4.9411,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.1,Making Decisions and Solving Problems,LV,Level,5.54,27,0.4099,4.6926,6.3776,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.2,Thinking Creatively,IM,Importance,3.83,28,0.1013,3.6210,4.0366,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.2,Thinking Creatively,LV,Level,4.05,26,0.4554,3.1123,4.9880,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.3,Updating and Using Relevant Knowledge,IM,Importance,4.65,28,0.1443,4.3512,4.9433,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.3,Updating and Using Relevant Knowledge,LV,Level,6.53,27,0.1610,6.1988,6.8606,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.4,Developing Objectives and Strategies,IM,Importance,3.39,29,0.4282,2.5096,4.2639,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.4,Developing Objectives and Strategies,LV,Level,3.48,29,0.5665,2.3212,4.6420,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.5,Scheduling Work and Activities,IM,Importance,3.36,28,0.3748,2.5879,4.1261,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.5,Scheduling Work and Activities,LV,Level,3.44,28,0.4662,2.4822,4.3954,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",IM,Importance,4.51,29,0.1771,4.1511,4.8768,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",LV,Level,5.50,29,0.3544,4.7773,6.2291,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.a.1,Performing General Physical Activities,IM,Importance,4.57,29,0.1263,4.3129,4.8303,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.a.1,Performing General Physical Activities,LV,Level,4.36,29,0.3296,3.6837,5.0340,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.a.2,Handling and Moving Objects,IM,Importance,4.09,29,0.2081,3.6642,4.5167,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.a.2,Handling and Moving Objects,LV,Level,4.14,29,0.6648,2.7768,5.5001,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.a.3,Controlling Machines and Processes,IM,Importance,2.86,28,0.3263,2.1885,3.5273,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.a.3,Controlling Machines and Processes,LV,Level,2.40,28,0.7660,0.8311,3.9744,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",IM,Importance,2.25,29,0.3451,1.5430,2.9568,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",LV,Level,1.29,29,0.4216,0.4313,2.1584,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.1,Working with Computers,IM,Importance,4.38,29,0.1949,3.9828,4.7814,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.1,Working with Computers,LV,Level,3.74,29,0.3559,3.0123,4.4703,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",IM,Importance,1.66,29,0.2969,1.0472,2.2637,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",LV,Level,0.92,29,0.4396,0.0184,1.8193,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,IM,Importance,1.73,29,0.3413,1.0270,2.4252,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,LV,Level,0.98,29,0.4413,0.0762,1.8840,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.5,Repairing and Maintaining Electronic Equipment,IM,Importance,1.77,29,0.3607,1.0303,2.5079,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.5,Repairing and Maintaining Electronic Equipment,LV,Level,1.14,29,0.5426,0.0327,2.2556,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.6,Documenting/Recording Information,IM,Importance,4.86,29,0.0761,4.7013,5.0000,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.3.b.6,Documenting/Recording Information,LV,Level,4.97,29,0.3438,4.2665,5.6752,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.1,Interpreting the Meaning of Information for Others,IM,Importance,4.13,29,0.2069,3.7057,4.5533,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.1,Interpreting the Meaning of Information for Others,LV,Level,3.26,29,0.7538,1.7191,4.8073,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",IM,Importance,4.60,28,0.1307,4.3270,4.8635,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",LV,Level,4.21,29,0.6547,2.8671,5.5492,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.3,Communicating with People Outside the Organization,IM,Importance,3.41,29,0.6235,2.1340,4.6885,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.3,Communicating with People Outside the Organization,LV,Level,3.43,29,0.9033,1.5754,5.2758,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,IM,Importance,4.40,29,0.2797,3.8288,4.9746,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,LV,Level,5.09,29,0.2935,4.4934,5.6958,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.5,Assisting and Caring for Others,IM,Importance,4.94,28,0.0339,4.8743,5.0000,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.5,Assisting and Caring for Others,LV,Level,5.89,29,0.3226,5.2244,6.5459,N,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.6,Selling or Influencing Others,IM,Importance,2.18,29,0.3446,1.4735,2.8852,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.A.4.a.6,Selling or Influencing Others,LV,Level,1.56,28,0.4989,0.5359,2.5834,N,N,08/2021,Incumbent
+== work_context: 305390 lines
+O*NET-SOC Code,Title,Element ID,Element Name,Scale ID,Scale Name,Category,Data Value,N,Standard Error,Lower CI Bound,Upper CI Bound,Recommend Suppress,Not Relevant,Date,Domain Source
+29-1141.00,Registered Nurses,4.C.1.a.2.c,Public Speaking,CX,Context,,2.32,33,0.3241,1.6635,2.9837,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),1,42.17,33,14.4993,17.8429,70.9953,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),2,22.46,33,10.4806,7.8356,49.6690,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),3,5.98,33,4.4898,1.2324,24.4511,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),4,19.64,33,8.1336,7.8834,41.1169,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),5,9.75,33,6.9517,2.1180,35.0635,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.f,Telephone Conversations,CX,Context,,4.94,34,0.0483,4.8376,5.0000,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),1,0.00,34,0.0000,,,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),2,0.00,34,0.0000,,,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),3,2.11,34,2.1498,0.2600,15.1700,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),4,2.19,34,1.7744,0.4137,10.7742,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),5,95.70,34,2.9344,83.9184,98.9553,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.h,E-Mail,CX,Context,,4.31,34,0.3790,3.5349,5.0000,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),1,15.44,34,9.3823,4.0598,44.0664,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),2,0.00,34,0.0000,,,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),3,2.25,34,1.9244,0.3882,12.0006,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),4,3.14,34,2.1747,0.7507,12.1937,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),5,79.17,34,10.1476,52.0801,93.0014,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.j,Written Letters and Memos,CX,Context,,3.28,33,0.3633,2.5390,4.0188,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),1,20.63,33,9.5506,7.3415,46.0269,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),2,0.94,33,0.9807,0.1096,7.5297,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),3,26.73,33,8.8513,12.6848,47.8048,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),4,33.32,33,9.8452,16.8528,55.2062,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),5,18.38,33,9.0251,6.2027,43.4043,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CX,Context,,4.94,34,0.0367,4.8668,5.0000,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CXP,Context (Categories 1-5),1,0.00,34,0.0000,,,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CXP,Context (Categories 1-5),2,0.47,34,0.4976,0.0549,3.9318,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CXP,Context (Categories 1-5),3,1.16,34,0.7845,0.2934,4.5030,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CXP,Context (Categories 1-5),4,2.11,34,2.1498,0.2600,15.1700,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CXP,Context (Categories 1-5),5,96.25,34,2.5206,86.1087,99.0680,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.4,Contact With Others,CX,Context,,4.89,34,0.0647,4.7590,5.0000,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.4,Contact With Others,CXP,Context (Categories 1-5),1,0.00,34,0.0000,,,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.4,Contact With Others,CXP,Context (Categories 1-5),2,0.00,34,0.0000,,,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.4,Contact With Others,CXP,Context (Categories 1-5),3,2.11,34,2.1498,0.2600,15.1700,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.4,Contact With Others,CXP,Context (Categories 1-5),4,6.71,34,4.6421,1.5657,24.5394,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.a.4,Contact With Others,CXP,Context (Categories 1-5),5,91.18,34,5.2032,73.4881,97.4700,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.e,Work With or Contribute to a Work Group or Team,CX,Context,,4.90,34,0.0566,4.7840,5.0000,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.e,Work With or Contribute to a Work Group or Team,CXP,Context (Categories 1-5),1,0.00,34,0.0000,,,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.e,Work With or Contribute to a Work Group or Team,CXP,Context (Categories 1-5),2,0.47,34,0.4976,0.0549,3.9318,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.e,Work With or Contribute to a Work Group or Team,CXP,Context (Categories 1-5),3,0.47,34,0.4976,0.0549,3.9318,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.e,Work With or Contribute to a Work Group or Team,CXP,Context (Categories 1-5),4,7.73,34,4.8611,2.0511,25.1050,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.e,Work With or Contribute to a Work Group or Team,CXP,Context (Categories 1-5),5,91.33,34,5.0485,74.2213,97.4684,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.f,Deal With External Customers or the Public in General,CX,Context,,4.52,34,0.2004,4.1097,4.9251,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.f,Deal With External Customers or the Public in General,CXP,Context (Categories 1-5),1,3.00,34,2.3971,0.5752,14.1843,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.f,Deal With External Customers or the Public in General,CXP,Context (Categories 1-5),2,0.69,34,0.5125,0.1528,3.0790,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.f,Deal With External Customers or the Public in General,CXP,Context (Categories 1-5),3,12.27,34,7.3360,3.3753,35.8800,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.f,Deal With External Customers or the Public in General,CXP,Context (Categories 1-5),4,9.65,34,5.8999,2.6266,29.7332,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.f,Deal With External Customers or the Public in General,CXP,Context (Categories 1-5),5,74.39,34,9.5500,51.1615,88.9551,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.g,Coordinate or Lead Others in Accomplishing Work Activities,CX,Context,,4.44,34,0.1779,4.0809,4.8046,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.g,Coordinate or Lead Others in Accomplishing Work Activities,CXP,Context (Categories 1-5),1,0.00,34,0.0000,,,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.g,Coordinate or Lead Others in Accomplishing Work Activities,CXP,Context (Categories 1-5),2,0.47,34,0.4976,0.0549,3.9318,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.g,Coordinate or Lead Others in Accomplishing Work Activities,CXP,Context (Categories 1-5),3,12.78,34,6.6427,4.1782,33.0018,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.g,Coordinate or Lead Others in Accomplishing Work Activities,CXP,Context (Categories 1-5),4,28.74,34,9.1762,13.9507,50.0907,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.b.1.g,Coordinate or Lead Others in Accomplishing Work Activities,CXP,Context (Categories 1-5),5,58.00,34,12.4523,32.8023,79.6231,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.c.1,Health and Safety of Other Workers,CX,Context,,4.19,34,0.3554,3.4708,4.9169,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.c.1,Health and Safety of Other Workers,CXP,Context (Categories 1-5),1,11.62,34,6.6996,3.3681,33.1439,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.c.1,Health and Safety of Other Workers,CXP,Context (Categories 1-5),2,0.00,34,0.0000,,,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.c.1,Health and Safety of Other Workers,CXP,Context (Categories 1-5),3,11.61,34,5.9479,3.8849,29.9297,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.c.1,Health and Safety of Other Workers,CXP,Context (Categories 1-5),4,10.92,34,7.9834,2.2554,39.4328,N,,08/2021,Incumbent
+29-1141.00,Registered Nurses,4.C.1.c.1,Health and Safety of Other Workers,CXP,Context (Categories 1-5),5,65.85,34,12.4944,38.3723,85.6562,N,,08/2021,Incumbent
+== work_context_categories: 282 lines
+Element ID,Element Name,Scale ID,Scale Name,Category,Category Description
+4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),1,Never
+4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),2,Once a year or more but not every month
+4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),3,Once a month or more but not every week
+4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),4,Once a week or more but not every day
+4.C.1.a.2.c,Public Speaking,CXP,Context (Categories 1-5),5,Every day
+4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),1,Never
+4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),2,Once a year or more but not every month
+4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),3,Once a month or more but not every week
+4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),4,Once a week or more but not every day
+4.C.1.a.2.f,Telephone Conversations,CXP,Context (Categories 1-5),5,Every day
+4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),1,Never
+4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),2,Once a year or more but not every month
+4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),3,Once a month or more but not every week
+4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),4,Once a week or more but not every day
+4.C.1.a.2.h,E-Mail,CXP,Context (Categories 1-5),5,Every day
+4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),1,Never
+4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),2,Once a year or more but not every month
+4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),3,Once a month or more but not every week
+4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),4,Once a week or more but not every day
+4.C.1.a.2.j,Written Letters and Memos,CXP,Context (Categories 1-5),5,Every day
+4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CXP,Context (Categories 1-5),1,Never
+4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CXP,Context (Categories 1-5),2,Once a year or more but not every month
+4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CXP,Context (Categories 1-5),3,Once a month or more but not every week
+4.C.1.a.2.l,Face-to-Face Discussions with Individuals and Within Teams,CXP,Context (Categories 1-5),4,Once a week or more but not every day
+== job_zones: 924 lines
+O*NET-SOC Code,Title,Job Zone,Date,Domain Source
+29-1141.00,Registered Nurses,4,08/2021,Analyst
+== job_zone_reference: 5 lines
+Job Zone,Name,Experience,Education,Job Training,Examples,SVP Range
+2,Job Zone 1-2: Very Little to Some Preparation Needed,"Some occupations may need little or no previous experience; others require several months to a year of experience. For example, landscaping and groundskeeping workers might require very little training or previous experience, while agricultural equipment operators can benefit from on-the job training.","Usually requires a high school diploma or GED, though some occupations may not.",Ranges from a few days to one year of on-the-job training.,"These occupations involve following instructions and often involve using your knowledge and skills to help others. Examples include dishwashers, landscaping and groundskeeping workers, counter and rental clerks, dental laboratory technicians, and security guards.",(Below 6.0)
+3,Job Zone Three: Medium Preparation Needed,"Previous work-related skill, knowledge, or experience is required for these occupations. For example, an electrician must have completed three or four years of apprenticeship or several years of vocational training, and often must have passed a licensing exam, in order to perform the job.","Most occupations in this zone require training in vocational schools, related on-the-job experience, or an associate's degree.",Employees in these occupations usually need one or two years of training involving both on-the-job experience and informal training with experienced workers. A recognized apprenticeship program may be associated with these occupations.,"These occupations usually involve using communication and organizational skills to coordinate, supervise, manage, or train others to accomplish goals. Examples include hydroelectric production managers, desktop publishers, electricians, agricultural technicians, barbers, court reporters and simultaneous captioners, and medical assistants.",(6.0 to < 7.0)
+4,Job Zone Four: Considerable Preparation Needed,"A considerable amount of work-related skill, knowledge, or experience is needed for these occupations. For example, an accountant must complete four years of college and work for several years in accounting to be considered qualified.","Most of these occupations require a four-year bachelor's degree, but some do not.","Employees in these occupations usually need several years of work-related experience, on-the-job training, and/or vocational training.","Many of these occupations involve coordinating, supervising, managing, or training others. Examples include real estate brokers, sales managers, database administrators, graphic designers, conservation scientists, art directors, and cost estimators.",(7.0 to < 8.0)
+5,Job Zone Five: Extensive Preparation Needed,"Extensive skill, knowledge, and experience are needed for these occupations. Many require more than five years of experience. For example, surgeons must complete four years of college and an additional five to seven years of specialized medical training to be able to do their job.","Most of these occupations require graduate school. For example, they may require a master's degree, and some require a Ph.D., M.D., or J.D. (law degree).","Employees may need some on-the-job training, but most of these occupations assume that the person will already have the required skills, knowledge, work-related experience, and/or training.","These occupations often involve coordinating, training, supervising, or managing the activities of others to accomplish goals. Very advanced communication and organizational skills are required. Examples include pharmacists, lawyers, astronomers, biologists, clergy, physician assistants, and veterinarians.",(8.0 and above)
+== education: 11496 lines
+O*NET-SOC Code,Title,Element ID,Element Name,Scale ID,Scale Name,Category,Data Value,N,Standard Error,Lower CI Bound,Upper CI Bound,Recommend Suppress,Date,Domain Source
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1,0.00,28,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2,0.76,28,0.7809,0.0916,6.0188,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3,22.50,28,15.6984,4.3780,64.8038,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4,0.00,28,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5,19.39,28,10.6458,5.6103,49.3151,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6,55.92,28,18.2975,21.6698,85.3362,Y,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7,0.00,28,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8,1.43,28,1.4323,0.1791,10.4661,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9,0.00,28,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10,0.00,28,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11,0.00,28,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12,0.00,28,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,2.D.4.a,Job-Related Professional Certification,IM,Importance,,3.74,28,0.2173,3.2912,4.1828,N,08/2021,Incumbent
+== education_categories: 25 lines
+Element ID,Element Name,Scale ID,Scale Name,Category,Category Description
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1,Less than a High School Diploma
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2,High School Diploma or the equivalent (such as a GED)
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3,Post-Secondary Certificate
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4,Some College Courses
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5,Associate's Degree or other 2-year degree
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6,Bachelor's Degree
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7,Post-Baccalaureate Certificate
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8,Master's Degree
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9,Post-Master's Certificate
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11,Doctoral Degree
+2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12,Post-Doctoral Training
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),1,Less than a High School Diploma
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),2,High School Diploma or the equivalent (such as a GED)
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),3,Post-Secondary Certificate
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),4,Some College Courses
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),5,Associate's Degree or other 2-year degree
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),6,Bachelor's Degree
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),7,Post-Baccalaureate Certificate
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),8,Master's Degree
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),9,Post-Master's Certificate
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),10,Doctor's Degree - Professional Practice (such as a J.D. for Law or an M.D. for Medicine)
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),11,Doctor's Degree - Research/Scholarship (such as a Ph.D.)
+2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),12,Post-Doctoral Training
+== task_statements: 18839 lines
+O*NET-SOC Code,Title,Task ID,Task,Task Type,Incumbents Responding,Date,Domain Source
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",Core,89,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",Core,88,08/2021,Incumbent
+29-1141.00,Registered Nurses,1846,Direct or supervise less-skilled nursing or healthcare personnel or supervise a particular unit.,Core,88,08/2021,Incumbent
+29-1141.00,Registered Nurses,1845,"Monitor all aspects of patient care, including diet and physical activity.",Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1850,"Instruct individuals, families, or other groups on topics such as health education, disease prevention, or childbirth and develop health improvement programs.",Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1842,Modify patient treatment plans as indicated by patients' responses and conditions.,Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1857,Conduct specified laboratory tests.,Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1848,Observe nurses and visit patients to ensure proper nursing care.,Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1849,"Assess the needs of individuals, families, or communities, including assessment of individuals' home or work environments, to identify potential health or safety problems.",Core,89,08/2021,Incumbent
+29-1141.00,Registered Nurses,1865,"Work with individuals, groups, or families to plan or implement programs designed to improve the overall health of communities.",Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1847,Prepare patients for and assist with examinations or treatments.,Core,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1861,"Perform administrative or managerial functions, such as taking responsibility for a unit's staff, budget, planning, or long-range goals.",Supplemental,87,08/2021,Incumbent
+29-1141.00,Registered Nurses,1844,"Order, interpret, and evaluate diagnostic tests to identify and assess patient's condition.",Supplemental,88,08/2021,Incumbent
+29-1141.00,Registered Nurses,1859,"Prescribe or recommend drugs, medical devices, or other forms of treatment, such as physical therapy, inhalation therapy, or related therapeutic procedures.",Supplemental,89,08/2021,Incumbent
+29-1141.00,Registered Nurses,1860,"Direct or coordinate infection control programs, advising or consulting with specified personnel about necessary precautions.",Supplemental,88,08/2021,Incumbent
+29-1141.00,Registered Nurses,1851,"Prepare rooms, sterile instruments, equipment, or supplies and ensure that stock of supplies is maintained.",Supplemental,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1854,"Administer local, inhalation, intravenous, or other anesthetics.",Supplemental,87,08/2021,Incumbent
+29-1141.00,Registered Nurses,1862,Provide or arrange for training or instruction of auxiliary personnel or students.,Supplemental,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1863,Refer students or patients to specialized health resources or community agencies furnishing assistance.,Supplemental,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1856,"Perform physical examinations, make tentative diagnoses, and treat patients en route to hospitals or at disaster site triage centers.",Supplemental,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1864,Consult with institutions or associations regarding issues or concerns relevant to the practice and profession of nursing.,Supplemental,90,08/2021,Incumbent
+29-1141.00,Registered Nurses,1852,Inform physician of patient's condition during anesthesia.,Supplemental,89,08/2021,Incumbent
+29-1141.00,Registered Nurses,1866,Engage in research activities related to nursing.,Supplemental,90,08/2021,Incumbent
+== task_ratings: 165781 lines
+O*NET-SOC Code,Title,Task ID,Task,Scale ID,Scale Name,Category,Data Value,N,Standard Error,Lower CI Bound,Upper CI Bound,Recommend Suppress,Date,Domain Source
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,FT,Frequency of Task (Categories 1-7),1,0.00,88,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,FT,Frequency of Task (Categories 1-7),2,1.73,88,1.7172,0.2344,11.6102,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,FT,Frequency of Task (Categories 1-7),3,1.87,88,1.7295,0.2940,11.0154,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,FT,Frequency of Task (Categories 1-7),4,4.25,88,3.0127,1.0061,16.2065,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,FT,Frequency of Task (Categories 1-7),5,34.09,88,6.5344,22.4947,47.9743,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,FT,Frequency of Task (Categories 1-7),6,25.33,88,6.9011,14.1097,41.1969,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,FT,Frequency of Task (Categories 1-7),7,32.73,88,9.5120,17.0899,53.4491,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,IM,Importance,,4.74,89,0.1015,4.5398,4.9433,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1841,Record patients' medical information and vital signs.,RT,Relevance of Task,,100.00,90,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,FT,Frequency of Task (Categories 1-7),1,0.00,87,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,FT,Frequency of Task (Categories 1-7),2,1.94,87,1.7829,0.3068,11.2999,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,FT,Frequency of Task (Categories 1-7),3,8.69,87,4.5366,2.9619,22.8723,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,FT,Frequency of Task (Categories 1-7),4,5.72,87,3.1522,1.8622,16.2421,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,FT,Frequency of Task (Categories 1-7),5,20.39,87,4.9768,12.2237,32.0272,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,FT,Frequency of Task (Categories 1-7),6,34.66,87,5.9957,23.8651,47.3136,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,FT,Frequency of Task (Categories 1-7),7,28.60,87,9.9218,13.2263,51.2715,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,IM,Importance,,4.70,87,0.0989,4.5012,4.8946,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.,RT,Relevance of Task,,99.62,90,0.3895,97.1267,99.9512,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",FT,Frequency of Task (Categories 1-7),1,0.00,88,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",FT,Frequency of Task (Categories 1-7),2,0.00,88,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",FT,Frequency of Task (Categories 1-7),3,1.84,88,1.8272,0.2501,12.2851,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",FT,Frequency of Task (Categories 1-7),4,0.00,88,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",FT,Frequency of Task (Categories 1-7),5,44.69,88,9.3863,27.5302,63.2192,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",FT,Frequency of Task (Categories 1-7),6,20.51,88,6.5211,10.4372,36.3629,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",FT,Frequency of Task (Categories 1-7),7,32.96,88,6.1579,22.0273,46.1030,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",IM,Importance,,4.69,88,0.0851,4.5232,4.8614,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1839,"Maintain accurate, detailed reports and records.",RT,Relevance of Task,,96.75,90,2.7204,84.2038,99.4039,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",FT,Frequency of Task (Categories 1-7),1,0.00,85,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",FT,Frequency of Task (Categories 1-7),2,2.74,85,1.9739,0.6436,10.9392,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",FT,Frequency of Task (Categories 1-7),3,2.17,85,1.8526,0.3911,11.1643,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",FT,Frequency of Task (Categories 1-7),4,4.20,85,3.1102,0.9313,16.9446,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",FT,Frequency of Task (Categories 1-7),5,38.97,85,8.3290,24.1425,56.1664,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",FT,Frequency of Task (Categories 1-7),6,22.05,85,5.1474,13.4862,33.9083,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",FT,Frequency of Task (Categories 1-7),7,29.87,85,8.9926,15.3531,50.0049,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",IM,Importance,,4.61,87,0.0771,4.4518,4.7584,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions.",RT,Relevance of Task,,93.33,90,5.2560,72.3237,98.6845,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",FT,Frequency of Task (Categories 1-7),1,0.00,65,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",FT,Frequency of Task (Categories 1-7),2,2.12,65,1.4483,0.5360,8.0289,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",FT,Frequency of Task (Categories 1-7),3,11.76,65,4.5547,5.2528,24.2583,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",FT,Frequency of Task (Categories 1-7),4,6.10,65,3.6054,1.8151,18.5953,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",FT,Frequency of Task (Categories 1-7),5,47.13,65,8.2453,31.5153,63.3202,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",FT,Frequency of Task (Categories 1-7),6,9.26,65,4.2314,3.5965,21.8181,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",FT,Frequency of Task (Categories 1-7),7,23.63,65,5.3442,14.6223,35.8613,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",IM,Importance,,4.56,66,0.1214,4.3209,4.8056,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",RT,Relevance of Task,,68.76,89,6.0518,55.7030,79.3953,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",FT,Frequency of Task (Categories 1-7),1,0.00,82,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",FT,Frequency of Task (Categories 1-7),2,0.89,82,0.8780,0.1219,6.1372,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",FT,Frequency of Task (Categories 1-7),3,4.88,82,2.8584,1.4814,14.8722,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",FT,Frequency of Task (Categories 1-7),4,25.82,82,7.2009,14.1478,42.3811,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",FT,Frequency of Task (Categories 1-7),5,24.66,82,5.8234,14.9243,37.9138,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",FT,Frequency of Task (Categories 1-7),6,24.95,82,8.3059,12.0936,44.5564,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",FT,Frequency of Task (Categories 1-7),7,18.80,82,6.1290,9.4346,33.9808,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",IM,Importance,,4.48,84,0.1332,4.2107,4.7405,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans.",RT,Relevance of Task,,92.58,88,5.4812,71.8653,98.3872,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1846,Direct or supervise less-skilled nursing or healthcare personnel or supervise a particular unit.,FT,Frequency of Task (Categories 1-7),1,0.00,71,0.0000,,,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1846,Direct or supervise less-skilled nursing or healthcare personnel or supervise a particular unit.,FT,Frequency of Task (Categories 1-7),2,0.32,71,0.3353,0.0413,2.5067,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1846,Direct or supervise less-skilled nursing or healthcare personnel or supervise a particular unit.,FT,Frequency of Task (Categories 1-7),3,3.43,71,2.6632,0.7075,15.0128,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1846,Direct or supervise less-skilled nursing or healthcare personnel or supervise a particular unit.,FT,Frequency of Task (Categories 1-7),4,9.06,71,7.5039,1.5929,37.9956,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1846,Direct or supervise less-skilled nursing or healthcare personnel or supervise a particular unit.,FT,Frequency of Task (Categories 1-7),5,50.08,71,6.1029,38.1426,62.0167,N,08/2021,Incumbent
+29-1141.00,Registered Nurses,1846,Direct or supervise less-skilled nursing or healthcare personnel or supervise a particular unit.,FT,Frequency of Task (Categories 1-7),6,13.20,71,4.7062,6.2820,25.6510,N,08/2021,Incumbent
+== work_styles: 37423 lines
+O*NET-SOC Code,Title,Element ID,Element Name,Scale ID,Scale Name,Data Value,Date,Domain Source
+29-1141.00,Registered Nurses,1.D.1.a,Innovation,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.a,Innovation,WI,Work Styles Impact,1.20,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.b,Achievement Orientation,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.b,Achievement Orientation,WI,Work Styles Impact,1.20,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.c,Intellectual Curiosity,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.c,Intellectual Curiosity,WI,Work Styles Impact,1.41,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.d,Tolerance for Ambiguity,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.d,Tolerance for Ambiguity,WI,Work Styles Impact,1.41,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.e,Initiative,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.e,Initiative,WI,Work Styles Impact,1.32,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.f,Adaptability,DR,Distinctiveness Rank,2.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.f,Adaptability,WI,Work Styles Impact,2.25,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.g,Self-Confidence,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.g,Self-Confidence,WI,Work Styles Impact,1.66,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.h,Perseverance,DR,Distinctiveness Rank,3.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.h,Perseverance,WI,Work Styles Impact,2.08,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.i,Leadership Orientation,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.1.i,Leadership Orientation,WI,Work Styles Impact,1.48,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.a,Humility,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.a,Humility,WI,Work Styles Impact,1.28,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.b,Sincerity,DR,Distinctiveness Rank,1.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.b,Sincerity,WI,Work Styles Impact,2.14,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.c,Empathy,DR,Distinctiveness Rank,4.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.c,Empathy,WI,Work Styles Impact,2.27,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.d,Cooperation,DR,Distinctiveness Rank,8.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.d,Cooperation,WI,Work Styles Impact,2.64,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.e,Optimism,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.e,Optimism,WI,Work Styles Impact,1.56,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.f,Social Orientation,DR,Distinctiveness Rank,7.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.2.f,Social Orientation,WI,Work Styles Impact,2.24,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.3.a,Cautiousness,DR,Distinctiveness Rank,9.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.3.a,Cautiousness,WI,Work Styles Impact,2.32,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.3.b,Attention to Detail,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.3.b,Attention to Detail,WI,Work Styles Impact,3.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.3.c,Dependability,DR,Distinctiveness Rank,0.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.3.c,Dependability,WI,Work Styles Impact,2.93,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.3.d,Integrity,DR,Distinctiveness Rank,10.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.3.d,Integrity,WI,Work Styles Impact,2.55,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.4.a,Stress Tolerance,DR,Distinctiveness Rank,5.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.4.a,Stress Tolerance,WI,Work Styles Impact,2.21,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.4.b,Self-Control,DR,Distinctiveness Rank,6.00,12/2025,AI/Expert
+29-1141.00,Registered Nurses,1.D.4.b,Self-Control,WI,Work Styles Impact,2.14,12/2025,AI/Expert
+== scales_reference: 34 lines
+Scale ID,Scale Name,Minimum,Maximum
+AO,Automation,1,5
+CF,Frequency,1,5
+CN,Amount of Contact,1,5
+CT,Context,1,3
+CTP,Context (Categories 1-3),0,100
+CX,Context,1,5
+CXP,Context (Categories 1-5),0,100
+DR,Distinctiveness Rank,0,10
+DS,Summary Display Rank,0,100
+EX,Extent,1,7
+FM,Amount of Freedom,1,5
+FT,Frequency of Task (Categories 1-7),0,100
+HW,Hours Per Week,1,3
+IH,Occupational Interest High-Point,0,6
+IJ,Importance,1,5
+IM,Importance,1,5
+IP,Impact of Decisions,1,5
+LC,Level of Competition,1,5
+LV,Level,0,7
+OI,Occupational Interests,1,7
+OJ,On-The-Job Training (Categories 1-9),0,100
+PT,On-Site Or In-Plant Training (Categories 1-9),0,100
+PX,Proximity,1,5
+RE,Responsibility,1,5
+== raw ok 3893 bytes
