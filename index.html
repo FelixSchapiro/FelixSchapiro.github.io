@@ -79,7 +79,11 @@ h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:24px}
 .cf .note{font-size:14px;color:var(--muted);margin:0}
 footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:14.5px;color:var(--muted)}
 footer p{margin:0 0 8px;max-width:70ch}
+nav ul{flex-wrap:wrap;justify-content:flex-end}
+nav ul li,nav .home{flex:none;white-space:nowrap}
 @media(max-width:760px){.about,.proj,#contact .grid{grid-template-columns:minmax(0,1fr)}nav ul a{padding:0 8px}}
+@media(max-width:640px){nav .home{display:none}nav .wrap{justify-content:flex-start;padding-top:12px;padding-bottom:12px}nav ul{justify-content:flex-start;margin-left:-8px;gap:0}nav ul a{font-size:15.5px;padding:0 9px}}
+@media(max-width:340px){nav ul a{font-size:14.5px;padding:0 6px}}
 @media(prefers-reduced-motion:no-preference){.proj{transition:transform .15s}.proj:hover{transform:translateY(-2px)}}
 </style>
 </head>
