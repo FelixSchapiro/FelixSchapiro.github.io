@@ -375,7 +375,7 @@ function scoreAll(ans) {
     s -= 0.4 * BASE[c.soc];
     const yrs = c.education.years ?? 0;
     const over = Math.max(0, yrs - train);
-    if (over > 0) s -= over <= 0.5 ? 0.6 : 1.5 + 0.6 * over;
+    if (over > 0) s -= over <= 0.5 ? 1.0 : 1.5 + 0.6 * over;
     return {c, s, contrib, over, yrs};
   }).sort((a, b) => b.s - a.s);
   const hi = list[0].s, lo = list.at(-1).s;
