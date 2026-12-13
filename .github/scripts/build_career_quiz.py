@@ -38,6 +38,10 @@ CAREERS = [
     ("31-9092", "Medical assistants", "Direct care and support", ["31-9092.00"], ["Medical Assistants"]),
 ]
 
+# Where O*NET has no ratings for an occupation, borrow them from the closest related occupation.
+FALLBACK = {"29-2042": (["29-2043.00"], "paramedics"),
+            "21-1018": (["21-1014.00", "21-1011.00", "21-1013.00", "21-1019.00"], "a closely related counseling occupation")}
+
 # Quiz traits. (file, element name or list of candidate names, scale, how to read it)
 INTERESTS = {"R": "Realistic", "I": "Investigative", "A": "Artistic", "S": "Social", "E": "Enterprising", "C": "Conventional"}
 SPECIFIC = {"lifesci": "Life Science", "medsci": "Medical Science", "physsci": "Physical Science", "socsvc": "Social Service",
@@ -51,10 +55,10 @@ ACTIVITIES = {"care": ["Assisting and Caring for Others"], "physical": ["Perform
 CONTEXT = {"talk": ["Contact With Others"], "germs": ["Exposed to Disease or Infections"], "standing": ["Spend Time Standing"],
            "hands": ["Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls"],
            "pace": ["Time Pressure"], "stakes": ["Consequence of Error"], "freedom": ["Freedom to Make Decisions"],
-           "conflict": ["Deal With Unpleasant, Angry, or Discourteous People", "Deal With Unpleasant or Angry People", "Frequency of Conflict Situations"],
+           "conflict": ["Dealing With Unpleasant, Angry, or Discourteous People", "Deal With Unpleasant, Angry, or Discourteous People", "Conflict Situations"],
            "vehicle": ["In an Enclosed Vehicle or Operate Enclosed Equipment", "In an Enclosed Vehicle or Equipment"],
            "outdoors": ["Outdoors, Exposed to All Weather Conditions", "Outdoors, Exposed to Weather"],
-           "repeat": ["Importance of Repeating Same Tasks"], "responsible": ["Responsible for Others' Health and Safety"],
+           "repeat": ["Importance of Repeating Same Tasks"],
            "coordinate": ["Coordinate or Lead Others in Accomplishing Work Activities"]}
 # Share of workers on an irregular schedule (Work Schedules, category 2)
 SCHEDULE = ["Work Schedules"]
@@ -91,7 +95,7 @@ def main():
     base = f"https://www.onetcenter.org/dl_files/database/db_{major}_{minor}_csv/"
     report.append(f"O*NET version {version}")
 
-    codes = {c for row in CAREERS for c in row[3]}
+    codes = {c for row in CAREERS for c in row[3]} | {c for fb, _ in FALLBACK.values() for c in fb}
     wanted = lambda r: r["O*NET-SOC Code"] in codes
 
     def load(name):
@@ -152,22 +156,38 @@ def main():
 
     out = []
     for soc, name, area, onet, hrsa_names in CAREERS:
-        raw = {}
+        raw, borrowed = {}, set()
+        fb_codes, fb_name = FALLBACK.get(soc, ([], None))
+
+        def measure(fn):
+            v = avg([fn(c) for c in onet])
+            if v is None:
+                for c in fb_codes:
+                    v = fn(c)
+                    if v is not None:
+                        borrowed.add(c)
+                        break
+            return v
+
         for k, n in INTERESTS.items():
-            raw[k] = avg([pick(interests, c, [n]) for c in onet])
+            raw[k] = measure(lambda c: pick(interests, c, [n]))
         for k, n in SPECIFIC.items():
-            raw[k] = avg([pick(specific, c, [n]) for c in onet])
+            raw[k] = measure(lambda c: pick(specific, c, [n]))
         for k, ns in ACTIVITIES.items():
-            raw[k] = avg([pick(activities, c, ns) for c in onet])
+            raw[k] = measure(lambda c: pick(activities, c, ns))
         for k, ns in CONTEXT.items():
-            raw[k] = avg([pick(context, c, ns) for c in onet])
-        raw["irregular"] = avg([schedule.get(c) for c in onet])
+            raw[k] = measure(lambda c: pick(context, c, ns))
+        raw["irregular"] = measure(lambda c: schedule.get(c))
+        edu_codes = [c for c in onet if edu.get(c)] or [next((c for c in fb_codes if edu.get(c)), None)]
+        edu_codes = [c for c in edu_codes if c]
+        if not any(edu.get(c) for c in onet) and edu_codes:
+            borrowed.update(edu_codes)
 
         # Education: share of workers at each level, averaged across codes
         dist = {}
-        for c in onet:
+        for c in edu_codes:
             for cat, share in edu.get(c, {}).items():
-                dist[cat] = dist.get(cat, 0) + share / len(onet)
+                dist[cat] = dist.get(cat, 0) + share / len(edu_codes)
         total = sum(dist.values()) or 1
         cum, median_cat = 0, None
         for cat in sorted(dist):
@@ -178,7 +198,8 @@ def main():
         years = EDU_YEARS.get(median_cat)
 
         task_list = {}
-        for c in onet:
+        task_codes = [c for c in onet if tasks.get(c)] or [next((c for c in fb_codes if tasks.get(c)), None)]
+        for c in [c for c in task_codes if c]:
             for t, im in tasks.get(c, {}).items():
                 task_list[t] = max(im or 0, task_list.get(t, 0))
         top_tasks = [t for t, _ in sorted(task_list.items(), key=lambda x: -x[1])[:6]]
@@ -208,11 +229,15 @@ def main():
             "tasks": top_tasks,
             "education": {"typical": edu_labels.get(median_cat), "years": years,
                           "common": [{"level": edu_labels.get(cat), "share": round(s, 3)} for cat, s in common]},
-            "job_zone": avg([zones.get(c) for c in onet]),
-            "job_zone_name": zone_names.get(round(avg([zones.get(c) for c in onet]) or 0)),
+            "job_zone": measure(lambda c: zones.get(c)),
+            "job_zone_name": zone_names.get(round(measure(lambda c: zones.get(c)) or 0)),
+            "borrowed": ({"from": fb_name, "codes": sorted(borrowed),
+                          "titles": [occ[c]["Title"] for c in sorted(borrowed) if c in occ]} if borrowed else None),
             "riasec": {k: raw[k] for k in INTERESTS},
             "pay": pay, "outlook": outlook, "raw": raw,
         })
+        if borrowed:
+            report.append(f"{soc} {name}: borrowed ratings from {', '.join(sorted(borrowed))}")
         missing = [k for k, v in raw.items() if v is None]
         if missing:
             report.append(f"{soc} {name}: missing {', '.join(missing)}")
