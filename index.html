@@ -36,6 +36,8 @@ h1,h2{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600;line-
 h1{font-size:clamp(44px,8vw,84px);color:var(--heroink);letter-spacing:-0.01em}
 .hero p{font-size:clamp(17px,2vw,20px);max-width:34em;margin:18px 0 0;color:var(--heroink)}
 .hero .own{font-size:15px;opacity:.8;margin-top:10px}
+.hero .li{display:inline-flex;align-items:center;gap:10px;margin-top:22px;min-height:44px;padding:0 18px;border-radius:99px;background:#0a66c2;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 6px 18px rgba(10,102,194,.25)}
+.hero .li:hover{filter:brightness(1.08)}
 section{padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
 h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:24px}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px);align-items:start}
@@ -69,7 +71,7 @@ footer p{margin:0 0 8px;max-width:70ch}
 </style>
 </head>
 <body>
-<nav aria-label="Site"><div class="wrap"><a class="home" href="#top">felixschapiro.com</a><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li></ul></div></nav>
+<nav aria-label="Site"><div class="wrap"><a class="home" href="#top">felixschapiro.com</a><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="https://www.linkedin.com/in/felix-schapiro-b9460a53" rel="me noopener">LinkedIn</a></li></ul></div></nav>
 
 <header id="top">
 <svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -84,6 +86,7 @@ footer p{margin:0 0 8px;max-width:70ch}
 <h1>Felix Schapiro</h1>
 <p>Public servant in Richmond, Virginia, working on how the Commonwealth trains, supports and connects its workforce.</p>
 <p class="own">felixschapiro.com is Felix's personal domain and the home of his projects.</p>
+<a class="li" href="https://www.linkedin.com/in/felix-schapiro-b9460a53" rel="me noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>Connect on LinkedIn</span></a>
 </div>
 </header>
 
@@ -132,7 +135,7 @@ footer p{margin:0 0 8px;max-width:70ch}
 
 <footer><div class="wrap">
 <p>This is the personal website of Felix Schapiro. The projects here are personal work. They are not official products of the Commonwealth of Virginia or any state agency, and the views are his own.</p>
-<p>© 2026 Felix Schapiro</p>
+<p>© 2026 Felix Schapiro · <a href="https://www.linkedin.com/in/felix-schapiro-b9460a53" rel="me noopener">LinkedIn</a></p>
 </div></footer>
 </body>
 </html>
