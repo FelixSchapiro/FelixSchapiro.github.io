@@ -1,4 +1,5 @@
 O*NET version 31.0
+Work context elements available: Conflict Situations; Consequence of Error; Contact With Others; Coordinate or Lead Others in Accomplishing Work Activities; Deal With External Customers or the Public in General; Dealing With Unpleasant, Angry, or Discourteous People; Dealing with Violent or Physically Aggressive People; Degree of Automation; Determine Tasks, Priorities and Goals; Duration of Typical Work Week; E-Mail; Exposed to Contaminants; Exposed to Cramped Work Space, Awkward Positions; Exposed to Disease or Infections; Exposed to Extremely Bright or Inadequate Lighting Conditions; Exposed to Hazardous Conditions; Exposed to Hazardous Equipment; Exposed to High Places; Exposed to Minor Burns, Cuts, Bites, or Stings; Exposed to Radiation; Exposed to Sounds, Noise Levels that are Distracting or Uncomfortable; Exposed to Very Hot or Cold Temperatures; Exposed to Whole Body Vibration; Face-to-Face Discussions with Individuals and Within Teams; Freedom to Make Decisions; Frequency of Decision Making; Health and Safety of Other Workers; Impact of Decisions on Co-workers or Company Results; Importance of Being Exact or Accurate; Importance of Repeating Same Tasks; In an Enclosed Vehicle or Operate Enclosed Equipment; In an Open Vehicle or Operating Equipment; Indoors, Environmentally Controlled; Indoors, Not Environmentally Controlled; Level of Competition; Outdoors, Exposed to All Weather Conditions; Outdoors, Under Cover; Pace Determined by Speed of Equipment; Physical Proximity; Public Speaking; Spend Time Bending or Twisting Your Body; Spend Time Climbing Ladders, Scaffolds, or Poles; Spend Time Keeping or Regaining Balance; Spend Time Kneeling, Crouching, Stooping, or Crawling; Spend Time Making Repetitive Motions; Spend Time Sitting; Spend Time Standing; Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls; Spend Time Walking or Running; Telephone Conversations; Time Pressure; Wear Common Protective or Safety Equipment such as Safety Shoes, Glasses, Gloves, Hearing Protection, Hard Hats, or Life Jackets; Wear Specialized Protective or Safety Equipment such as Breathing Apparatus, Safety Harness, Full Protection Suits, or Radiation Protection; Work Outcomes and Results of Other Workers; Work Schedules; Work With or Contribute to a Work Group or Team; Written Letters and Memos
 29-1141 Registered nurses: missing conflict, responsible
 29-2061 Licensed practical nurses: missing conflict, responsible
 31-1131 Nursing assistants: missing conflict, responsible
@@ -7,3 +8,15 @@ O*NET version 31.0
 29-1215 Family medicine physicians: missing conflict, responsible
 29-1223 Psychiatrists: missing conflict, responsible
 19-3033 Clinical and counseling psychologists: missing conflict, responsible
+21-1018 Substance abuse and mental health counselors: missing R, I, A, S, E, C, lifesci, medsci, physsci, socsvc, advise, teach, personal, protective, tech, care, physical, decide, analyze, documenting, computers, machines, relate, lead, talk, germs, standing, hands, pace, stakes, freedom, conflict, vehicle, outdoors, repeat, responsible, coordinate, irregular
+21-1022 Healthcare social workers: missing conflict, responsible
+29-1021 General dentists: missing conflict, responsible
+29-1292 Dental hygienists: missing conflict, responsible
+31-9091 Dental assistants: missing conflict, responsible
+29-1051 Pharmacists: missing conflict, responsible
+29-2052 Pharmacy technicians: missing conflict, responsible
+29-1123 Physical therapists: missing conflict, responsible
+29-1126 Respiratory therapists: missing conflict, responsible
+29-2042 Emergency medical technicians: missing care, physical, decide, analyze, documenting, computers, machines, relate, lead, talk, germs, standing, hands, pace, stakes, freedom, conflict, vehicle, outdoors, repeat, responsible, coordinate, irregular
+31-1120 Home health and personal care aides: missing conflict, responsible
+31-9092 Medical assistants: missing conflict, responsible
