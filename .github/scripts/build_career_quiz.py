@@ -116,6 +116,7 @@ def main():
             context.setdefault(r["O*NET-SOC Code"], {})[r["Element Name"]] = num(r["Data Value"])
         if r["Element Name"] in SCHEDULE and r["Scale ID"] == "CTP" and r["Category"] == "2":
             schedule[r["O*NET-SOC Code"]] = num(r["Data Value"])
+    report.append("Work context elements available: " + "; ".join(sorted(ctx_names)))
     edu = {}
     for r in load("education"):
         if r["Scale ID"] == "RL" and r["Category"]:
@@ -203,7 +204,7 @@ def main():
         out.append({
             "soc": soc, "name": name, "area": area, "onet": onet,
             "onet_titles": [occ[c]["Title"] for c in onet if c in occ],
-            "description": " ".join(descs) if len(descs) == 1 else descs[0],
+            "description": descs[0] if descs else "",
             "tasks": top_tasks,
             "education": {"typical": edu_labels.get(median_cat), "years": years,
                           "common": [{"level": edu_labels.get(cat), "share": round(s, 3)} for cat, s in common]},
@@ -245,12 +246,15 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         json.dump(payload, f, indent=1)
-    report.append("Work context elements available: " + "; ".join(sorted(ctx_names)))
 
 
 if __name__ == "__main__":
     try:
         main()
+    except BaseException:
+        import traceback
+        report.append(traceback.format_exc())
+        raise
     finally:
         os.makedirs(os.path.dirname(REPORT), exist_ok=True)
         with open(REPORT, "w") as f:
