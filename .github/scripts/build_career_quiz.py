@@ -63,6 +63,9 @@ CONTEXT = {"talk": ["Contact With Others"], "germs": ["Exposed to Disease or Inf
 # Share of workers on an irregular schedule (Work Schedules, category 2)
 SCHEDULE = ["Work Schedules"]
 # Rough years of school after high school for each O*NET education category
+# Used only when O*NET has no education ratings: its Job Zone, which describes typical preparation
+ZONE_EDU = {1: ("Little or no formal training", 0), 2: ("A high school diploma, sometimes with short training", 0),
+            3: ("Vocational training or an associate's degree", 1.5), 4: ("Usually a bachelor's degree", 4), 5: ("A graduate degree", 6)}
 EDU_YEARS = {1: 0, 2: 0, 3: 1, 4: 1, 5: 2, 6: 4, 7: 5, 8: 6, 9: 7, 10: 8, 11: 8, 12: 11}
 
 report = []
@@ -196,6 +199,12 @@ def main():
                 median_cat = cat
         common = sorted(((cat, s / total) for cat, s in dist.items() if s / total >= 0.1), key=lambda x: -x[1])[:3]
         years = EDU_YEARS.get(median_cat)
+        typical, edu_source = edu_labels.get(median_cat), "education"
+        zone = measure(lambda c: zones.get(c))
+        if median_cat is None and zone:
+            typical, years = ZONE_EDU[round(zone)]
+            edu_source = "job_zone"
+            report.append(f"{soc} {name}: no education ratings, used Job Zone {zone}")
 
         task_list = {}
         task_codes = [c for c in onet if tasks.get(c)] or [next((c for c in fb_codes if tasks.get(c)), None)]
@@ -227,7 +236,7 @@ def main():
             "onet_titles": [occ[c]["Title"] for c in onet if c in occ],
             "description": descs[0] if descs else "",
             "tasks": top_tasks,
-            "education": {"typical": edu_labels.get(median_cat), "years": years,
+            "education": {"typical": typical, "years": years, "source": edu_source,
                           "common": [{"level": edu_labels.get(cat), "share": round(s, 3)} for cat, s in common]},
             "job_zone": measure(lambda c: zones.get(c)),
             "job_zone_name": zone_names.get(round(measure(lambda c: zones.get(c)) or 0)),
