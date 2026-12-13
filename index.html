@@ -65,14 +65,26 @@ h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:24px}
 .dash b{font-weight:600;color:#ffffff}
 .dash span{font-size:14.5px;opacity:.8}
 .next{margin-top:28px;color:var(--muted)}
+#contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px);align-items:start}
+#contact .lede{margin:0 0 12px;max-width:40ch}
+#contact .mail a{font-weight:600;text-underline-offset:3px}
+.cf{display:grid;gap:16px;max-width:620px}
+.cf label{display:grid;gap:6px;font-weight:500;font-size:15px}
+.cf input,.cf textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+.cf textarea{min-height:160px;resize:vertical}
+.cf input:focus-visible,.cf textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px;border-color:transparent}
+.cf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cf button{justify-self:start;font:inherit;font-weight:600;min-height:48px;padding:0 24px;border:0;border-radius:99px;background:var(--accent);color:#fff;cursor:pointer}
+.cf button:hover{filter:brightness(1.06)}
+.cf .note{font-size:14px;color:var(--muted);margin:0}
 footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:14.5px;color:var(--muted)}
 footer p{margin:0 0 8px;max-width:70ch}
-@media(max-width:760px){.about,.proj{grid-template-columns:minmax(0,1fr)}nav ul a{padding:0 8px}}
+@media(max-width:760px){.about,.proj,#contact .grid{grid-template-columns:minmax(0,1fr)}nav ul a{padding:0 8px}}
 @media(prefers-reduced-motion:no-preference){.proj{transition:transform .15s}.proj:hover{transform:translateY(-2px)}}
 </style>
 </head>
 <body>
-<nav aria-label="Site"><div class="wrap"><a class="home" href="#top">felixschapiro.com</a><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="https://www.linkedin.com/in/felix-schapiro-b9460a53" rel="me noopener">LinkedIn</a></li></ul></div></nav>
+<nav aria-label="Site"><div class="wrap"><a class="home" href="#top">felixschapiro.com</a><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li><li><a href="https://www.linkedin.com/in/felix-schapiro-b9460a53" rel="me noopener">LinkedIn</a></li></ul></div></nav>
 
 <header id="top">
 <svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -130,6 +142,26 @@ footer p{margin:0 0 8px;max-width:70ch}
 </div>
 </a>
 <p class="next">More projects will be added here as they launch.</p>
+</div>
+</section>
+<section id="contact" class="wrap">
+<div class="grid">
+<div>
+<h2>Contact</h2>
+<p class="lede">Questions about the projects, or want to connect? Send a note and it comes straight to me.</p>
+<p class="mail">Or email <a href="mailto:felix@felixschapiro.com">felix@felixschapiro.com</a></p>
+</div>
+<form class="cf" action="https://formsubmit.co/felix@felixschapiro.com" method="POST">
+<input type="hidden" name="_subject" value="New message from felixschapiro.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://felixschapiro.com/contact/thanks/">
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+<label>Your name<input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+<label>Your email<input type="email" name="email" autocomplete="email" required maxlength="200"></label>
+<label>Message<textarea name="message" required maxlength="5000"></textarea></label>
+<button type="submit">Send message</button>
+<p class="note">Your message is delivered by FormSubmit, a free form service, and is used only to reply to you.</p>
+</form>
 </div>
 </section>
 </main>
