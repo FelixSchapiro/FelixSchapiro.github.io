@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which health care career is right for me? A quiz</title>
+<meta name="description" content="A quick, fun quiz that matches you with health care careers using real job data: what the work involves, the training it takes, and what it pays in Virginia.">
+<meta property="og:title" content="Which health care career is right for me?">
+<meta property="og:description" content="Thirteen quick questions. Twenty careers. Real data on the work, the training and the pay in Virginia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf8f4,#0e1622);--card:light-dark(#ffffff,#152235);--ink:light-dark(#14202e,#e8eef5);--muted:light-dark(#4a5a6c,#a6b4c4);
+--line:light-dark(#e3e8ee,#24344a);--panel:light-dark(#eef3f8,#1a2a40);--accent:light-dark(#d9462b,#ff7a5c);--accent-soft:light-dark(#fde6df,#3a2320);
+--blue:light-dark(#2f4d70,#8ca6c2);--blue-soft:light-dark(#e4ecf5,#1c2c44);--good:light-dark(#2e7d4f,#6fcf97);--warn:light-dark(#b3541e,#ffb27a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-height:60px;font-size:15px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+nav a.home{font-weight:600}
+nav .sep{color:var(--muted)}
+nav span.here{color:var(--muted)}
+main{padding:clamp(24px,5vw,56px) 0 64px}
+.screen{display:none}.screen.on{display:block}
+@media(prefers-reduced-motion:no-preference){.screen.on{animation:rise .35s ease both}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
+
+/* Intro */
+.intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.intro h1{font-size:clamp(36px,6.5vw,60px);margin:10px 0 16px;letter-spacing:-.01em}
+.intro p{color:var(--muted);font-size:18px;margin:0 0 24px;max-width:36em}
+.btn{appearance:none;border:0;background:var(--accent);color:#fff;font:600 17px/1 Inter,system-ui,sans-serif;padding:0 26px;min-height:52px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:var(--panel)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14.5px;color:var(--muted);list-style:none;padding:0}
+.facts li::before{content:"✓ ";color:var(--good);font-weight:700}
+.art{aspect-ratio:1;max-width:340px;justify-self:center;width:100%}
+.art svg{width:100%;height:100%;display:block}
+@media(prefers-reduced-motion:no-preference){.art .bob{animation:bob 4s ease-in-out infinite}.art .bob2{animation:bob 5s ease-in-out .6s infinite}@keyframes bob{50%{transform:translateY(-8px)}}}
+
+/* Question */
+.progress{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.bar{flex:1;height:8px;border-radius:99px;background:var(--panel);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#f29a5d);border-radius:99px;transition:width .35s ease}
+.count{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.qtext{font-size:clamp(26px,4.4vw,38px);margin:0 0 8px}
+.qsub{color:var(--muted);margin:0 0 22px}
+.opts{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:20px}
+.opt{appearance:none;text-align:left;font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px 18px;cursor:pointer;display:flex;gap:14px;align-items:center;min-height:72px;transition:border-color .15s,transform .15s,background .15s}
+.opt:hover{border-color:var(--accent);transform:translateY(-2px)}
+.opt[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft)}
+.opt .e{font-size:28px;line-height:1;flex:none;width:36px;text-align:center}
+.opt .t{font-weight:500}
+.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:26px;gap:12px}
+.link{appearance:none;background:none;border:0;font:500 15px Inter,system-ui,sans-serif;color:var(--muted);cursor:pointer;min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
+.link:hover{color:var(--ink)}
+
+/* Results */
+.res-top{text-align:center;margin-bottom:28px}
+.res-top .kicker{display:block;margin-bottom:8px}
+.res-top h1{font-size:clamp(34px,6vw,54px)}
+.res-top p{color:var(--muted);margin:10px auto 0;max-width:34em}
+.career{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px color-mix(in srgb,var(--ink) 7%,transparent)}
+.career .head{padding:clamp(20px,4vw,32px);background:linear-gradient(135deg,var(--accent-soft),var(--blue-soft));display:flex;gap:18px;align-items:center}
+.career .icon{font-size:clamp(44px,8vw,64px);line-height:1;flex:none}
+.career .area{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.career h2{font-size:clamp(26px,4.5vw,38px);margin-top:4px}
+.career .body{padding:clamp(20px,4vw,32px);display:grid;gap:22px}
+.why{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.why li{background:var(--panel);border-radius:999px;padding:6px 14px;font-size:14.5px}
+.why li.miss{background:transparent;border:1px dashed var(--warn);color:var(--warn)}
+.career h3{font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.career p{margin:0}
+.tasks{margin:0;padding-left:20px}
+.tasks li{margin:4px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+.stat{background:var(--panel);border-radius:14px;padding:14px 16px}
+.stat .k{font-size:13px;color:var(--muted)}
+.stat .v{font-family:Fraunces,Georgia,serif;font-size:26px;font-weight:600;line-height:1.15;margin:2px 0;font-variant-numeric:tabular-nums}
+.stat .s{font-size:13.5px;color:var(--muted)}
+.edu{display:grid;gap:6px}
+.edu .row{display:grid;grid-template-columns:minmax(0,1fr) 120px 42px;gap:10px;align-items:center;font-size:15px}
+.edu .track{height:8px;background:var(--panel);border-radius:99px;overflow:hidden}
+.edu .track i{display:block;height:100%;background:var(--blue);border-radius:99px}
+.edu .pct{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.sub-note{font-size:14px;color:var(--muted)}
+.more{display:flex;flex-wrap:wrap;gap:10px 20px}
+.more a{font-weight:600;color:var(--accent);min-height:44px;display:inline-flex;align-items:center}
+.runners{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin:18px 0 0}
+.mini{appearance:none;font:inherit;color:inherit;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;cursor:pointer;display:flex;gap:14px;align-items:center;min-height:72px}
+.mini:hover{border-color:var(--accent)}
+.mini .e{font-size:30px}
+.mini b{display:block;font-weight:600}
+.mini span{font-size:14px;color:var(--muted)}
+.section-title{font-size:clamp(22px,3.4vw,28px);margin:40px 0 4px}
+.section-sub{color:var(--muted);margin:0 0 14px}
+.ranked{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ranked li{border-bottom:1px solid var(--line)}
+.ranked button{appearance:none;width:100%;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;display:grid;grid-template-columns:28px 30px minmax(0,1fr) minmax(70px,30%);gap:10px;align-items:center;padding:10px 4px;min-height:52px}
+.ranked button:hover{background:var(--panel)}
+.ranked .n{color:var(--muted);font-variant-numeric:tabular-nums;font-size:14px}
+.ranked .nm small{display:block;color:var(--muted);font-size:13px}
+.ranked .meter{height:10px;background:var(--panel);border-radius:99px;overflow:hidden}
+.ranked .meter i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.ranked .long .meter i{background:var(--muted);opacity:.5}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+dialog{border:0;border-radius:22px;padding:0;max-width:min(760px,94vw);width:100%;background:transparent;color:inherit}
+dialog::backdrop{background:rgba(10,18,30,.55)}
+dialog .close{position:sticky;top:0;float:right;margin:12px;z-index:2}
+.about{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+.about h2{font-size:22px;color:var(--ink);margin-bottom:10px}
+.about ul{padding-left:20px;margin:8px 0 14px}
+.about li{margin:6px 0}
+.about p{margin:0 0 10px;max-width:72ch}
+footer{border-top:1px solid var(--line);padding:28px 0 44px;font-size:14.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:70ch}
+.err{background:var(--accent-soft);border-radius:14px;padding:16px 18px}
+@media(max-width:700px){.intro{grid-template-columns:minmax(0,1fr)}.art{max-width:220px;order:-1}.edu .row{grid-template-columns:minmax(0,1fr) 70px 40px}.career .head{flex-direction:row}}
+</style>
+</head>
+<body>
+<nav aria-label="Breadcrumb"><div class="wrap"><a class="home" href="/">felixschapiro.com</a><span class="sep" aria-hidden="true">/</span><a href="/health-workforce/">Health workforce</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Career quiz</span></div></nav>
+
+<main class="wrap">
+<section id="intro" class="screen on" aria-labelledby="intro-title">
+<div class="intro">
+<div>
+<span class="kicker">Health care career quiz</span>
+<h1 id="intro-title">Which health care career is right for you?</h1>
+<p>Answer 13 quick questions about what you enjoy, how you like to work and how long you want to train. We'll match you with health care careers using real data on what each job involves, the schooling it takes, and what it pays in Virginia.</p>
+<button class="btn" id="start" type="button">Start the quiz <span aria-hidden="true">→</span></button>
+<ul class="facts"><li>About 3 minutes</li><li>20 careers</li><li>Nothing to sign up for</li></ul>
+</div>
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 320 320">
+<circle cx="160" cy="160" r="150" fill="var(--blue-soft)"/>
+<g class="bob"><rect x="122" y="70" width="76" height="180" rx="18" fill="var(--accent)"/><rect x="70" y="122" width="180" height="76" rx="18" fill="var(--accent)"/></g>
+<g class="bob2"><circle cx="76" cy="84" r="22" fill="var(--card)" stroke="var(--blue)" stroke-width="5"/><path d="M66 84h20M76 74v20" stroke="var(--blue)" stroke-width="5" stroke-linecap="round"/></g>
+<g class="bob"><path d="M246 236c-14-10-30-22-30-36 0-9 7-16 15-16 6 0 11 3 15 8 4-5 9-8 15-8 8 0 15 7 15 16 0 14-16 26-30 36z" fill="var(--card)" stroke="var(--accent)" stroke-width="5" stroke-linejoin="round"/></g>
+<g class="bob2"><rect x="232" y="54" width="42" height="18" rx="9" transform="rotate(-35 253 63)" fill="var(--card)" stroke="var(--blue)" stroke-width="5"/></g>
+<g class="bob"><circle cx="70" cy="246" r="9" fill="var(--blue)"/><circle cx="96" cy="262" r="6" fill="var(--accent)"/></g>
+</svg>
+</div>
+</div>
+</section>
+
+<section id="quiz" class="screen" aria-live="polite">
+<div class="progress"><div class="bar" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="13"><i></i></div><span class="count"></span></div>
+<h2 class="qtext" id="qtext" tabindex="-1"></h2>
+<p class="qsub" id="qsub"></p>
+<div class="opts" role="group" aria-labelledby="qtext"></div>
+<div class="qnav"><button class="link" id="back" type="button">← Back</button><button class="link" id="restart1" type="button">Start over</button></div>
+</section>
+
+<section id="results" class="screen" aria-labelledby="res-title">
+<div class="res-top"><span class="kicker">Your top match</span><h1 id="res-title" tabindex="-1"></h1><p id="res-lede"></p></div>
+<div id="top-card"></div>
+<h2 class="section-title">Also a strong fit</h2>
+<p class="section-sub">Tap a career to see what the work and training look like.</p>
+<div class="runners" id="runners"></div>
+<h2 class="section-title">All 20 careers, ranked for you</h2>
+<p class="section-sub" id="ranked-sub">Longer bars mean a closer match to your answers.</p>
+<ol class="ranked" id="ranked"></ol>
+<div class="actions"><button class="btn" id="share" type="button">Share my results</button><button class="btn ghost" id="retake" type="button">Take it again</button></div>
+</section>
+
+<div id="load-error" class="err" hidden>The career data didn't load. Please refresh the page to try again.</div>
+
+<section class="about" aria-labelledby="about-title">
+<h2 id="about-title">How the quiz works</h2>
+<p>Each answer leans toward traits like hands-on care, fast pace, time with people, comfort with germs or years of school. Every career has a score on the same traits, taken from ratings by people who do the job. The quiz adds up how well each career's ratings line up with your answers. Careers that need more training than you said you want move down the list. It's a starting point for exploring, not career advice.</p>
+<p id="data-note"></p>
+<h2>Sources</h2>
+<ul id="sources">
+<li><a href="https://www.onetcenter.org/database.html">O*NET database</a>, U.S. Department of Labor: job tasks, work activities, work settings, interests and education levels.</li>
+<li><a href="https://www.bls.gov/oes/">Occupational Employment and Wage Statistics</a>, U.S. Bureau of Labor Statistics: Virginia pay and number of jobs, by way of the <a href="https://healthcareworkforcedata.felixschapiro.com/">Virginia health workforce dashboards</a>.</li>
+<li><a href="https://data.hrsa.gov/topics/health-workforce/workforce-projections">Health workforce projections</a>, Health Resources and Services Administration: projected supply and demand in Virginia, also by way of the dashboards.</li>
+</ul>
+<p id="onet-credit"></p>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p>This is a personal project by Felix Schapiro. It is not an official product of the Commonwealth of Virginia or any state agency, and the views are his own.</p>
+<p><a href="/">felixschapiro.com</a> · <a href="/health-workforce/">Health workforce projects</a></p>
+</div></footer>
+
+<dialog id="detail" aria-label="Career details"><button class="btn ghost close" type="button" id="close-detail">Close</button><div id="detail-body"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+// ---------- Questions ----------
+// Each option leans toward career traits (scaled 0 to 1 across the 20 careers in careers.json).
+const Q = [
+ {q:"A friend twists an ankle on a hike. What do you do first?", o:[
+  {e:"🩹",t:"Wrap it up and help them hobble back to the car",w:{care:.8,hands:.6,R:.4,physical:.3}},
+  {e:"🔍",t:"Ask what happened and figure out if it's broken",w:{I:.8,decide:.6,analyze:.4}},
+  {e:"💬",t:"Keep them calm and laughing so nobody panics",w:{S:.7,socsvc:.6,talk:.4}},
+  {e:"🗺️",t:"Pull up the map and plan the fastest way to get help",w:{protective:.6,C:.4,vehicle:.3,E:.3}}]},
+ {q:"Pick the class you'd happily take again.", o:[
+  {e:"🧬",t:"Biology or anatomy",w:{lifesci:.8,medsci:.5,I:.4}},
+  {e:"⚗️",t:"Chemistry",w:{physsci:.9,I:.5,analyze:.3}},
+  {e:"🧠",t:"Psychology or sociology",w:{socsvc:.8,advise:.6,S:.4}},
+  {e:"🏃",t:"Health or gym class",w:{physical:.7,R:.5,standing:.4}},
+  {e:"💻",t:"Computers or business",w:{computers:.6,C:.6,documenting:.3}}]},
+ {q:"How do you feel about blood, germs and bodily fluids?", o:[
+  {e:"😎",t:"Bring it on. Nothing grosses me out.",w:{germs:1,hands:.3}},
+  {e:"🙂",t:"I can handle it when I need to",w:{germs:.3}},
+  {e:"🙈",t:"I'd rather keep my distance",w:{germs:-1,care:-.3}}]},
+ {q:"Your ideal pace at work is…", o:[
+  {e:"🐢",t:"Steady and predictable",w:{repeat:.6,pace:-.5,stakes:-.3}},
+  {e:"🐝",t:"Busy, with lots of people to see",w:{talk:.6,pace:.3}},
+  {e:"⚡",t:"Adrenaline. Every minute counts.",w:{pace:.8,stakes:.6,vehicle:.3,irregular:.3}},
+  {e:"🧩",t:"Deep focus on one tough problem",w:{analyze:.6,I:.5,decide:.4,pace:-.2}}]},
+ {q:"On your feet or at a desk?", o:[
+  {e:"👟",t:"On my feet and moving all day",w:{standing:.8,physical:.6}},
+  {e:"⚖️",t:"A mix of both",w:{standing:.2}},
+  {e:"🪑",t:"Mostly sitting, thanks",w:{standing:-.8,physical:-.5,computers:.2}}]},
+ {q:"What kind of conversation do you enjoy most?", o:[
+  {e:"🫶",t:"Listening to someone's problems and helping them work through it",w:{socsvc:.8,advise:.7,S:.4,conflict:.2}},
+  {e:"🍎",t:"Explaining how something works until it finally clicks",w:{teach:.8,S:.3}},
+  {e:"👋",t:"Quick, friendly chats with lots of different people",w:{talk:.6,personal:.4,relate:.3}},
+  {e:"🤫",t:"I'd rather let my work do the talking",w:{talk:-.6,R:.4,hands:.3}}]},
+ {q:"Which of these sounds most satisfying?", o:[
+  {e:"🎯",t:"Making the final call on someone's treatment",w:{decide:.8,stakes:.6,freedom:.4,E:.3}},
+  {e:"🧭",t:"Being the go-to person who keeps the team running",w:{coordinate:.6,lead:.4,C:.4,documenting:.3}},
+  {e:"🛠️",t:"Mastering a precise skill with your hands",w:{hands:.8,R:.6}},
+  {e:"🌱",t:"Seeing someone feel a little better each day",w:{care:.8,S:.5,relate:.4,lead:.2}}]},
+ {q:"Nights, weekends and holiday shifts?", o:[
+  {e:"🌙",t:"No problem. I like a flexible schedule.",w:{irregular:.5}},
+  {e:"🤷",t:"Now and then is fine",w:{irregular:.2}},
+  {e:"📅",t:"I want regular weekday hours",w:{irregular:-.5}}]},
+ {q:"Where would you rather spend your workday?", o:[
+  {e:"🏥",t:"A busy hospital",w:{pace:.4,germs:.3,irregular:.15,stakes:.2,coordinate:.2}},
+  {e:"🏢",t:"A calm office or clinic",w:{pace:-.3,irregular:-.3,repeat:.2}},
+  {e:"🚑",t:"On the road, out in the community",w:{vehicle:.8,outdoors:.6,protective:.4}},
+  {e:"🏡",t:"In people's homes, one on one",w:{personal:.7,care:.4,physical:.3}}]},
+ {q:"Paperwork, charts and details?", o:[
+  {e:"🗂️",t:"I love a tidy, accurate record",w:{documenting:.6,C:.7,repeat:.3}},
+  {e:"📝",t:"Fine, as part of the job",w:{documenting:.1}},
+  {e:"🙅",t:"Keep it to a minimum, please",w:{documenting:-.6,C:-.5}}]},
+ {q:"Machines, monitors and new tech?", o:[
+  {e:"🤖",t:"Give me the equipment. I love figuring out how it works.",w:{machines:.8,computers:.4,R:.3}},
+  {e:"👍",t:"Comfortable with it, but people come first",w:{S:.3,relate:.2}},
+  {e:"🌿",t:"I'd rather work with people than screens",w:{computers:-.6,machines:-.4,S:.3}}]},
+ {q:"How much does a big paycheck matter to you?", o:[
+  {e:"💰",t:"A lot. I want top earnings.",w:{pay:1}},
+  {e:"🙂",t:"It matters, but it's not everything",w:{pay:.35}},
+  {e:"❤️",t:"I care more about the work itself",w:{}}]},
+ {q:"How long are you willing to train after high school?", sub:"Careers that take longer than this move down your list.", o:[
+  {e:"🚀",t:"A few months. I'm ready to start.",train:1},
+  {e:"🎓",t:"One or two years",train:2},
+  {e:"🏫",t:"Four years of college",train:4},
+  {e:"📚",t:"Grad school, six to eight years",train:8},
+  {e:"🏔️",t:"Whatever it takes, even 10 years or more",train:99}]}
+];
+
+// Plain-language names for traits, used to explain a match. [when the career is high, when it is low]
+const LABEL = {
+ R:["Practical, hands-on work","Less hands-on, more thinking"], I:["Lots of figuring things out","Less analysis, more doing"],
+ S:["Helping and connecting with people","Less people time"], E:["Taking the lead","Less selling and persuading"],
+ C:["Order, accuracy and routine","Fewer rules and routines"], A:["Room to be creative","Less creative work"],
+ care:["Direct, hands-on care","Less direct patient care"], hands:["Skilled work with your hands","Less hands-on work"],
+ physical:["Physically active","Less physically demanding"], standing:["On your feet a lot","More time sitting"],
+ germs:["Up close with germs and fluids","Little exposure to germs"], pace:["Fast-paced work","A calmer pace"],
+ stakes:["High-stakes calls","Lower-stakes day to day"], decide:["You make the decisions","Others make the big calls"],
+ freedom:["Freedom to decide how","More set procedures"], analyze:["Analyzing information","Less number crunching"],
+ documenting:["Careful records and charts","Light on paperwork"], computers:["Lots of computer work","Less screen time"],
+ machines:["Running medical equipment","Little equipment to run"], relate:["Building relationships","Less relationship work"],
+ lead:["Leading other staff","No one to supervise"], coordinate:["Coordinating the team","Less coordinating"],
+ talk:["Talking with people all day","Fewer conversations, more focus"], conflict:["Handling tough conversations","Fewer tense conversations"],
+ vehicle:["Work on the move","Mostly one workplace"], outdoors:["Time outdoors","Indoors"],
+ irregular:["Shifts, nights or weekends","Regular hours"], repeat:["Steady, familiar tasks","Lots of variety"],
+ lifesci:["Biology and the human body","Less biology"], medsci:["Medical science","Less medical science"],
+ physsci:["Chemistry and science","Less chemistry"], socsvc:["Supporting people through hard times","Less counseling"],
+ advise:["Counseling and advising","Less advising"], teach:["Teaching and explaining","Less teaching"],
+ personal:["Personal, one-on-one service","Less one-on-one service"], protective:["Keeping people safe in emergencies","Fewer emergencies"],
+ pay:["Higher pay in Virginia","Lower pay in Virginia"]
+};
+const ICON = {"29-1141":"🩺","29-2061":"💉","31-1131":"🤝","29-1171":"🩻","29-1071":"📋","29-1215":"👩‍⚕️","29-1223":"🧠","19-3033":"💭","21-1018":"🫶","21-1022":"🧭","29-1021":"🦷","29-1292":"🪥","31-9091":"😁","29-1051":"💊","29-2052":"🧪","29-1123":"🏃","29-1126":"🫁","29-2042":"🚑","31-1120":"🏡","31-9092":"🗂️"};
+const DASH = "https://healthcareworkforcedata.felixschapiro.com/professions#";
+
+// ---------- State ----------
+let DATA = null, answers = [], step = 0;
+const $ = (s) => document.querySelector(s);
+const fmt$ = (v) => v == null ? "n/a" : "$" + Math.round(v).toLocaleString("en-US");
+const fmtN = (v) => v == null ? "n/a" : Math.round(v).toLocaleString("en-US");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const lower = (s) => s.charAt(0).toLowerCase() + s.slice(1);
+
+function show(id) {
+  document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("on", s.id === id));
+  window.scrollTo({top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+}
+
+function renderQuestion() {
+  const item = Q[step];
+  $(".bar i").style.width = (step / Q.length * 100) + "%";
+  $(".bar").setAttribute("aria-valuenow", step);
+  $(".count").textContent = `${step + 1} of ${Q.length}`;
+  $("#qtext").textContent = item.q;
+  $("#qsub").textContent = item.sub || "";
+  $("#qsub").hidden = !item.sub;
+  const box = $(".opts");
+  box.innerHTML = "";
+  item.o.forEach((o, i) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "opt";
+    b.setAttribute("aria-pressed", answers[step] === i ? "true" : "false");
+    b.innerHTML = `<span class="e" aria-hidden="true">${o.e}</span><span class="t">${esc(o.t)}</span>`;
+    b.addEventListener("click", () => choose(i));
+    box.appendChild(b);
+  });
+  $("#back").style.visibility = step === 0 ? "hidden" : "visible";
+  $("#qtext").focus({preventScroll: true});
+}
+
+function choose(i) {
+  answers[step] = i;
+  document.querySelectorAll(".opt").forEach((b, j) => b.setAttribute("aria-pressed", j === i ? "true" : "false"));
+  setTimeout(() => {
+    if (step < Q.length - 1) { step++; renderQuestion(); }
+    else finish();
+  }, 220);
+}
+
+// ---------- Scoring ----------
+// Some careers sit at the far end of many traits, so they would top the list for
+// almost any answers. Each career's average pull across all answers is taken off
+// (in part) so the match reflects what makes your answers different.
+let BASE = null;
+function baseline() {
+  BASE = {};
+  for (const c of DATA.careers) {
+    let e = 0;
+    for (const q of Q) {
+      let m = 0;
+      for (const o of q.o) for (const [k, w] of Object.entries(o.w || {})) {
+        const v = c.traits[k];
+        if (v != null) m += w * (v - 0.5) * 2;
+      }
+      e += m / q.o.length;
+    }
+    BASE[c.soc] = e;
+  }
+}
+function scoreAll(ans) {
+  if (!BASE) baseline();
+  const userW = {};
+  let train = 99;
+  ans.forEach((a, qi) => {
+    const o = Q[qi].o[a];
+    if (o.train) train = o.train;
+    for (const [k, w] of Object.entries(o.w || {})) userW[k] = (userW[k] || 0) + w;
+  });
+  const list = DATA.careers.map((c) => {
+    let s = 0; const contrib = {};
+    for (const [k, w] of Object.entries(userW)) {
+      const v = c.traits[k];
+      if (v == null) continue;
+      const x = w * (v - 0.5) * 2;
+      contrib[k] = x; s += x;
+    }
+    s -= 0.4 * BASE[c.soc];
+    const yrs = c.education.years ?? 0;
+    const over = Math.max(0, yrs - train);
+    if (over > 0) s -= over <= 0.5 ? 0.6 : 1.5 + 0.6 * over;
+    return {c, s, contrib, over, yrs};
+  }).sort((a, b) => b.s - a.s);
+  const hi = list[0].s, lo = list.at(-1).s;
+  list.forEach((r) => r.pct = hi > lo ? 8 + 92 * (r.s - lo) / (hi - lo) : 100);
+  return {list, userW, train};
+}
+
+function reasons(r, userW) {
+  const out = Object.entries(r.contrib).filter(([, v]) => v > 0.12).sort((a, b) => b[1] - a[1]).slice(0, 4)
+    .map(([k]) => LABEL[k] ? LABEL[k][userW[k] > 0 ? 0 : 1] : null).filter(Boolean);
+  return [...new Set(out)].slice(0, 4);
+}
+
+function trainingYears(y) {
+  if (y == null) return "";
+  if (y === 0) return "On the job";
+  if (y < 1) return "< 1 yr";
+  if (y === 1) return "About 1 yr";
+  if (y === 1.5) return "1 to 2 yrs";
+  if (y >= 10) return "10+ yrs";
+  return y + " yrs";
+}
+
+function outlookText(o, name) {
+  if (!o || !o.adequacy) return null;
+  const p = Math.round(o.adequacy * 100);
+  if (o.adequacy < 0.95) return {v: `${p}%`, s: `Virginia is projected to have ${p}% of the ${lower(name)} it needs by ${o.year}. Good odds of finding work.`, tone: "good"};
+  if (o.adequacy <= 1.05) return {v: `${p}%`, s: `Supply and demand are projected to be about even in Virginia by ${o.year}.`};
+  return {v: `${p}%`, s: `Virginia is projected to have more ${lower(name)} than it needs by ${o.year}, so jobs may be more competitive.`};
+}
+
+function careerCard(r, userW) {
+  const c = r.c, why = reasons(r, userW);
+  const pay = c.pay, out = outlookText(c.outlook, c.name);
+  const edu = (c.education.common || []).map((e) => `<div class="row"><span>${esc(e.level)}</span><span class="track"><i style="width:${Math.round(e.share * 100)}%"></i></span><span class="pct">${Math.round(e.share * 100)}%</span></div>`).join("");
+  return `<article class="career">
+  <div class="head"><span class="icon" aria-hidden="true">${ICON[c.soc] || "🩺"}</span><div><div class="area">${esc(c.area)}</div><h2>${esc(c.name)}</h2></div></div>
+  <div class="body">
+   ${why.length || r.over ? `<div><h3>Why it fits you</h3><ul class="why">${why.map((w) => `<li>${esc(w)}</li>`).join("")}${r.over ? `<li class="miss">Needs more training than you picked</li>` : ""}</ul></div>` : ""}
+   <div><h3>What they do</h3><p>${esc(c.description)}</p></div>
+   ${c.tasks.length ? `<div><h3>A day might include</h3><ul class="tasks">${c.tasks.slice(0, 5).map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
+   <div class="stats">
+    ${pay ? `<div class="stat"><div class="k">Typical pay in Virginia</div><div class="v">${fmt$(pay.median ?? pay.mean)}</div><div class="s">${pay.p10 && pay.p90 ? `Most earn ${fmt$(pay.p10)} to ${fmt$(pay.p90)} a year` : `${pay.median ? "Median" : "Average"} yearly pay`}</div></div>` : ""}
+    ${pay && pay.jobs ? `<div class="stat"><div class="k">Jobs in Virginia</div><div class="v">${fmtN(pay.jobs)}</div><div class="s">Wage and salary jobs, ${pay.year}</div></div>` : ""}
+    ${c.education.years != null ? `<div class="stat"><div class="k">Training after high school</div><div class="v">${trainingYears(c.education.years)}</div><div class="s">Typically: ${esc(c.education.typical || "")}</div></div>` : ""}
+    ${out ? `<div class="stat"><div class="k">Future demand</div><div class="v">${out.v}</div><div class="s">${esc(out.s)}</div></div>` : ""}
+   </div>
+   ${edu ? `<div><h3>Education people in this job say it needs</h3><div class="edu">${edu}</div></div>` : ""}
+   ${c.borrowed ? `<p class="sub-note">O*NET has no work ratings for this job yet, so the quiz uses ratings for ${esc(c.borrowed.titles.join(" and ").toLowerCase() || c.borrowed.from)}.</p>` : ""}
+   <div class="more"><a href="${DASH}${c.soc}">See the full profile on the dashboards →</a><a href="https://www.onetonline.org/link/summary/${c.onet[0]}">More on O*NET OnLine →</a></div>
+  </div></article>`;
+}
+
+function finish() {
+  history.replaceState(null, "", "#a=" + answers.join(""));
+  renderResults();
+}
+
+function renderResults() {
+  const {list, userW, train} = scoreAll(answers);
+  const top = list[0];
+  $("#res-title").textContent = top.c.name;
+  const why = reasons(top, userW);
+  $("#res-lede").textContent = why.length ? `You lean toward ${why.slice(0, 2).map(lower).join(" and ")}. Here's what that career looks like in Virginia.` : "Here's what that career looks like in Virginia.";
+  $("#top-card").innerHTML = careerCard(top, userW);
+  const runners = list.slice(1, 4);
+  $("#runners").innerHTML = runners.map((r, i) => `<button type="button" class="mini" data-i="${i + 1}"><span class="e" aria-hidden="true">${ICON[r.c.soc] || "🩺"}</span><span><b>${esc(r.c.name)}</b><span>${esc(reasons(r, userW).slice(0, 2).join(" · ") || r.c.area)}</span></span></button>`).join("");
+  $("#ranked").innerHTML = list.map((r, i) => `<li class="${r.over ? "long" : ""}"><button type="button" data-i="${i}"><span class="n">${i + 1}</span><span aria-hidden="true">${ICON[r.c.soc] || "🩺"}</span><span class="nm">${esc(r.c.name)}${r.over ? "<small>Needs more training than you picked</small>" : ""}</span><span class="meter" role="img" aria-label="Match ${Math.round(r.pct)} out of 100"><i style="width:${r.pct}%"></i></span></button></li>`).join("");
+  $("#ranked-sub").textContent = train < 99 ? "Longer bars mean a closer match. Grey bars need more training than you picked." : "Longer bars mean a closer match to your answers.";
+  document.querySelectorAll("#runners .mini, #ranked button").forEach((b) => b.addEventListener("click", () => openDetail(list[+b.dataset.i], userW)));
+  show("results");
+  $("#res-title").focus({preventScroll: true});
+}
+
+function openDetail(r, userW) {
+  $("#detail-body").innerHTML = careerCard(r, userW);
+  const d = $("#detail");
+  if (d.showModal) d.showModal(); else d.setAttribute("open", "");
+}
+
+function restart() {
+  answers = []; step = 0;
+  history.replaceState(null, "", location.pathname);
+  show("quiz"); renderQuestion();
+}
+
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 2200); }
+
+$("#start").addEventListener("click", () => { show("quiz"); renderQuestion(); });
+$("#back").addEventListener("click", () => { if (step > 0) { step--; renderQuestion(); } });
+$("#restart1").addEventListener("click", restart);
+$("#retake").addEventListener("click", restart);
+$("#close-detail").addEventListener("click", () => $("#detail").close());
+$("#detail").addEventListener("click", (e) => { if (e.target.id === "detail") e.target.close(); });
+$("#share").addEventListener("click", async () => {
+  const url = location.href, top = $("#res-title").textContent;
+  const text = `My top health care career match: ${top}. Which one fits you?`;
+  if (navigator.share) { try { await navigator.share({title: "Health care career quiz", text, url}); return; } catch (e) { if (e.name === "AbortError") return; } }
+  try { await navigator.clipboard.writeText(url); toast("Link copied"); } catch { prompt("Copy this link:", url); }
+});
+
+// ---------- Load data ----------
+fetch("careers.json", {cache: "no-cache"}).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+  DATA = d;
+  const v = esc(d.onet_version);
+  $("#data-note").innerHTML = `Data last updated ${esc(new Date(d.updated + "T12:00:00").toLocaleDateString("en-US", {month: "long", day: "numeric", year: "numeric"}))} and checked for changes every night. Pay and jobs are from ${esc(d.oews_year)}. Future demand compares HRSA's projected supply and demand for ${esc(d.outlook_year)}.`;
+  $("#onet-credit").innerHTML = `This page includes information from the <a href="https://www.onetcenter.org/database.html">O*NET ${v} Database</a> by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> license. O*NET® is a trademark of USDOL/ETA. Felix Schapiro has modified all or some of this information: ratings are rescaled to compare these 20 careers, home health aides and personal care aides are combined, and a few careers without O*NET ratings borrow them from a closely related occupation. USDOL/ETA has not approved, endorsed, or tested these modifications.`;
+  const m = location.hash.match(/^#a=(\d+)$/);
+  if (m && m[1].length === Q.length && [...m[1]].every((ch, i) => +ch < Q[i].o.length)) {
+    answers = [...m[1]].map(Number);
+    renderResults();
+  }
+}).catch(() => { $("#load-error").hidden = false; $("#start").disabled = true; });
+</script>
+</body>
+</html>
