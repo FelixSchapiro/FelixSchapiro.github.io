@@ -26,6 +26,7 @@
    "education": {
     "typical": "Bachelor's Degree",
     "years": 4,
+    "source": "education",
     "common": [
      {
       "level": "Bachelor's Degree",
@@ -170,6 +171,7 @@
    "education": {
     "typical": "Some College Courses",
     "years": 1,
+    "source": "education",
     "common": [
      {
       "level": "Some College Courses",
@@ -314,6 +316,7 @@
    "education": {
     "typical": "Post-Secondary Certificate",
     "years": 1,
+    "source": "education",
     "common": [
      {
       "level": "High School Diploma or the equivalent (such as a GED)",
@@ -453,6 +456,7 @@
    "education": {
     "typical": "Master's Degree",
     "years": 6,
+    "source": "education",
     "common": [
      {
       "level": "Master's Degree",
@@ -593,6 +597,7 @@
    "education": {
     "typical": "Master's Degree",
     "years": 6,
+    "source": "education",
     "common": [
      {
       "level": "Master's Degree",
@@ -733,6 +738,7 @@
    "education": {
     "typical": "Doctoral Degree",
     "years": 8,
+    "source": "education",
     "common": [
      {
       "level": "Doctoral Degree",
@@ -873,6 +879,7 @@
    "education": {
     "typical": "Post-Doctoral Training",
     "years": 11,
+    "source": "education",
     "common": [
      {
       "level": "Post-Doctoral Training",
@@ -1013,6 +1020,7 @@
    "education": {
     "typical": "Doctoral Degree",
     "years": 8,
+    "source": "education",
     "common": [
      {
       "level": "Post-Doctoral Training",
@@ -1151,6 +1159,7 @@
    "education": {
     "typical": "Master's Degree",
     "years": 6,
+    "source": "education",
     "common": [
      {
       "level": "Master's Degree",
@@ -1295,6 +1304,7 @@
    "education": {
     "typical": "Master's Degree",
     "years": 6,
+    "source": "education",
     "common": [
      {
       "level": "Master's Degree",
@@ -1434,6 +1444,7 @@
    "education": {
     "typical": "Doctoral Degree",
     "years": 8,
+    "source": "education",
     "common": [
      {
       "level": "Doctoral Degree",
@@ -1574,6 +1585,7 @@
    "education": {
     "typical": "Associate's Degree or other 2-year degree",
     "years": 2,
+    "source": "education",
     "common": [
      {
       "level": "Associate's Degree or other 2-year degree",
@@ -1714,6 +1726,7 @@
    "education": {
     "typical": "Post-Secondary Certificate",
     "years": 1,
+    "source": "education",
     "common": [
      {
       "level": "Post-Secondary Certificate",
@@ -1853,6 +1866,7 @@
    "education": {
     "typical": "Doctoral Degree",
     "years": 8,
+    "source": "education",
     "common": [
      {
       "level": "Doctoral Degree",
@@ -1993,6 +2007,7 @@
    "education": {
     "typical": "Post-Secondary Certificate",
     "years": 1,
+    "source": "education",
     "common": [
      {
       "level": "Post-Secondary Certificate",
@@ -2137,6 +2152,7 @@
    "education": {
     "typical": "Master's Degree",
     "years": 6,
+    "source": "education",
     "common": [
      {
       "level": "Doctoral Degree",
@@ -2275,8 +2291,9 @@
     "Enforce safety rules and ensure careful adherence to physicians' orders."
    ],
    "education": {
-    "typical": null,
-    "years": null,
+    "typical": "Vocational training or an associate's degree",
+    "years": 1.5,
+    "source": "job_zone",
     "common": []
    },
    "job_zone": 3.0,
@@ -2406,8 +2423,9 @@
     "Administer first aid treatment or life support care to sick or injured persons in prehospital settings."
    ],
    "education": {
-    "typical": null,
-    "years": null,
+    "typical": "Vocational training or an associate's degree",
+    "years": 1.5,
+    "source": "job_zone",
     "common": []
    },
    "job_zone": 3.0,
@@ -2549,6 +2567,7 @@
    "education": {
     "typical": "High School Diploma or the equivalent (such as a GED)",
     "years": 0,
+    "source": "education",
     "common": [
      {
       "level": "High School Diploma or the equivalent (such as a GED)",
@@ -2688,6 +2707,7 @@
    "education": {
     "typical": "Post-Secondary Certificate",
     "years": 1,
+    "source": "education",
     "common": [
      {
       "level": "Post-Secondary Certificate",
