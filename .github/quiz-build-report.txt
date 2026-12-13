@@ -1,0 +1,9 @@
+O*NET version 31.0
+29-1141 Registered nurses: missing conflict, responsible
+29-2061 Licensed practical nurses: missing conflict, responsible
+31-1131 Nursing assistants: missing conflict, responsible
+29-1171 Nurse practitioners: missing conflict, responsible
+29-1071 Physician assistants: missing conflict, responsible
+29-1215 Family medicine physicians: missing conflict, responsible
+29-1223 Psychiatrists: missing conflict, responsible
+19-3033 Clinical and counseling psychologists: missing conflict, responsible
