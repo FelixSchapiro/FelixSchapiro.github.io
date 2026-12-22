@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Political tools · Felix Schapiro</title>
+<meta name="description" content="Felix Schapiro's political tools: a Virginia General Assembly bill tracker built from free public legislative data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1622);--ink:light-dark(#14202e,#e8eef5);--muted:light-dark(#4a5a6c,#a6b4c4);
+--line:light-dark(#d9e1ea,#24344a);--panel:light-dark(#eef3f8,#152235);--accent:light-dark(#d9462b,#ff7a5c);--accent-soft:light-dark(#fde6df,#3a2320);
+--r4:light-dark(#2f4d70,#111d30);--blue-soft:light-dark(#e4ecf5,#1c2c44)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-height:60px;font-size:15px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+nav .sep,nav .here{color:var(--muted)}
+header{background:linear-gradient(180deg,var(--blue-soft),var(--bg));padding:clamp(40px,7vw,88px) 0 clamp(24px,4vw,40px)}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+h1{font-size:clamp(38px,6.5vw,64px);margin:10px 0 16px;letter-spacing:-.01em}
+header p{font-size:clamp(17px,2vw,19px);color:var(--muted);max-width:40em;margin:0}
+main{padding:clamp(24px,4vw,44px) 0 clamp(56px,8vw,96px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px}
+.card{display:flex;flex-direction:column;text-decoration:none;border-radius:20px;overflow:hidden;background:var(--bg);border:1px solid var(--line);box-shadow:0 10px 30px color-mix(in srgb,var(--ink) 7%,transparent)}
+.card .top{padding:clamp(22px,3.5vw,32px);color:#fff;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;position:relative;overflow:hidden}
+.card.dash .top{background:var(--r4)}
+.card.quiz .top{background:linear-gradient(135deg,#d9462b,#f0884f)}
+.card.bills .top{background:linear-gradient(135deg,#1c3350,#2f4d70)}
+.card .badge{align-self:flex-start;background:rgba(255,255,255,.18);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600}
+.card .top .tag{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.card .top h2{font-size:clamp(26px,3.4vw,34px)}
+.card .top svg{position:absolute;right:-10px;top:-10px;width:150px;height:150px;opacity:.22}
+.card .txt{padding:clamp(20px,3.5vw,30px);display:flex;flex-direction:column;gap:14px;flex:1}
+.card p{margin:0;color:var(--muted)}
+.card ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.card li{background:var(--panel);border-radius:999px;padding:5px 12px;font-size:14px}
+.card .go{margin-top:auto;font-weight:600;color:var(--accent);display:inline-flex;align-items:center;min-height:44px}
+.card .meta{font-size:14px;color:var(--muted);margin-top:-10px}
+.note{margin-top:36px;color:var(--muted);max-width:70ch}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:14.5px;color:var(--muted)}
+footer p{margin:0 0 8px;max-width:70ch}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .15s,box-shadow .15s}.card:hover{transform:translateY(-3px);box-shadow:0 16px 40px color-mix(in srgb,var(--ink) 12%,transparent)}}
+</style>
+</head>
+<body>
+<nav aria-label="Breadcrumb"><div class="wrap"><a href="/">felixschapiro.com</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">Political tools</span></div></nav>
+<header><div class="wrap">
+<span class="kicker">Projects</span>
+<h1>Political tools</h1>
+<p>Tools for following Virginia government and politics, built from free public data and refreshed on their own.</p>
+</div></header>
+
+<main class="wrap">
+<div class="grid">
+<a class="card bills" href="https://va-bill-tracker.felix-schapiro.workers.dev/">
+<div class="top">
+<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="14" y="16" width="72" height="12" rx="4" fill="#fff"/><rect x="14" y="44" width="72" height="12" rx="4" fill="#fff"/><rect x="14" y="72" width="46" height="12" rx="4" fill="#fff"/></svg>
+<span class="tag">Tracker</span>
+<h2>Virginia bill tracker</h2>
+<span class="badge">Invite only</span>
+</div>
+<div class="txt">
+<p>Pick the General Assembly bills you follow and see where each one stands: its committee, next meeting, votes in each chamber and the Governor's action. Keep your own notes and positions on each bill, and download your list for Excel. Bill data comes from the Virginia Legislative Information System and refreshes about every hour.</p>
+<ul aria-label="Highlights"><li>Status dashboard</li><li>Bill history</li><li>Your own notes</li><li>Excel download</li></ul>
+<span class="go">Open the tracker →</span>
+<span class="meta">Accounts are by invitation</span>
+</div>
+</a>
+<!-- More political tools go here as cards. -->
+</div>
+<p class="note">These tools use only public data and name their sources. Check the official source before relying on any status.</p>
+</main>
+
+<footer><div class="wrap">
+<p>This is a personal project by Felix Schapiro. It is not an official product of the Commonwealth of Virginia or any state agency, and the views are his own.</p>
+<p><a href="/">felixschapiro.com</a></p>
+</div></footer>
+</body>
+</html>
